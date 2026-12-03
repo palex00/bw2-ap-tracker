@@ -1,0 +1,2 @@
+ENCOUNTER_MAPPING = {
+}

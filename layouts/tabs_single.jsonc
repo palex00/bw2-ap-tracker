@@ -1,0 +1,64 @@
+{
+    "tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Unova",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "Unova"
+                    ]
+                }
+            }
+            //{
+            //    "title": "Pokédex",
+            //    "content": {
+            //        "type": "dock",
+            //        "content": [
+            //            {
+            //            "type": "layout",
+            //            "key": "pokedex_grid"
+            //            }
+            //        ]
+            //    }
+            //},
+            //{
+                //"title": "Cities",
+                //"content": {
+                    //"type": "dock",
+                    //"content": [
+                        //{
+                        //"type": "layout",
+                        //"key": "cities"
+                        //}
+                    //]
+                //}
+            //},
+            //{
+                //"title": "Routes",
+                //"content": {
+                    //"type": "dock",
+                    //"content": [
+                        //{
+                        //"type": "layout",
+                        //"key": "routes"
+                        //}
+                    //]
+                //}
+            //},
+            //{
+                //"title": "Dungeons",
+                //"content": {
+                    //"type": "dock",
+                    //"content": [
+                        //{
+                        //"type": "layout",
+                        //"key": "dungeons"
+                        //}
+                    //]
+                //}
+            //}
+        ]
+    }
+}

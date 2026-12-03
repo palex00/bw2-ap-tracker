@@ -1,0 +1,19 @@
+{
+    "name": "Pokemon BW2 Archipelago",
+    "game_name": "Pokemon Black 2 and White 2",
+    "package_version": "0.0.1",
+    "package_uid": "pokemon_bw2_ap",
+    "min_poptracker_version": "0.35.4",
+    "author": "palex00",
+    "versions_url": "",
+    "variants": {
+        "standard": {
+            "display_name": "Map Tracker (Horizontal)",
+            "flags": ["ap"]
+        },
+        "var_vertical": {
+            "display_name": "Map Tracker (Vertical)",
+            "flags": ["ap"]
+        }
+    }
+}

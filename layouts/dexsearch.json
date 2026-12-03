@@ -1,0 +1,88 @@
+{
+    "dexsearch_grid": {
+        "type": "array",
+        "orientation": "horizontal",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "5,2,0,0",
+                "content": [
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": "8,0",
+                        "content": [
+                            {
+                                "type": "item",
+                                "item": "dexentrytop"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": "8,0",
+                        "content": [
+                            {
+                                "type": "item",
+                                "item": "dexentryleft"
+                            },
+                            {
+                                "type": "item",
+                                "item": "search_ID_result"
+                            },
+                            {
+                                "type": "item",
+                                "item": "dexentryright"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": "8,0",
+                        "content": [
+                            {
+                                "type": "item",
+                                "item": "dexentrybottom"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": "2,0",
+                        "content": [
+                            {
+                                "type": "item",
+                                "item": "dexsearch_digit1"
+                            },
+                            {
+                                "type": "item",
+                                "item": "dexsearch_digit2"
+                            },
+                            {
+                                "type": "item",
+                                "item": "dexsearch_digit3"
+                            },
+                            {
+                                "type": "itemgrid",
+                                "margin": "0,0,0,0",
+                                "item_margin": "0,-4",
+                                "rows": [
+                                    [
+                                        "search_reset"
+                                    ],
+                                    [
+                                        "go"
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

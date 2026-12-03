@@ -1,0 +1,14 @@
+{
+    "cities": {
+        "type": "array",
+        "content": []
+    },
+    "routes": {
+        "type": "array",
+        "content": []
+    },
+    "dungeons": {
+        "type": "array",
+        "content": []
+    }
+}
