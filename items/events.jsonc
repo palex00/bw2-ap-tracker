@@ -1,1 +1,333 @@
-[]
+[
+    {
+        "name": "Defeat Iris",
+        "type": "toggle",
+        "img": "images/events/event_defeat_iris.png",
+        "codes": "event_defeat_iris"
+    },
+    {
+        "name": "Meet the Fisherman on Route 8",
+        "type": "toggle",
+        "img": "images/events/event_route_8_fisherman.png",
+        "codes": "event_route_8_fisherman"
+    },
+    {
+        "name": "Cash in the TMs at Mistralton",
+        "type": "toggle",
+        "img": "images/events/event_tmhm_hunt.png",
+        "codes": "event_tmhm_hunt"
+    },
+    {
+        "name": "Defeat Ghetsis",
+        "type": "toggle",
+        "img": "images/events/event_defeat_ghetsis.png",
+        "codes": "event_defeat_ghetsis"
+    },
+    {
+        "name": "Defeat Cynthia",
+        "type": "toggle",
+        "img": "images/events/event_defeat_cynthia.png",
+        "codes": "event_defeat_cynthia"
+    },
+    {
+        "name": "Defeat Hugh",
+        "type": "toggle",
+        "img": "images/events/event_defeat_hugh.png",
+        "codes": "event_defeat_hugh"
+    },
+    {
+        "name": "Defeat Alder",
+        "type": "toggle",
+        "img": "images/events/event_defeat_alder.png",
+        "codes": "event_defeat_alder"
+    },
+    {
+        "name": "Defeat GAME FREAK Morimoto",
+        "type": "toggle",
+        "img": "images/events/event_defeat_gamefreak_morimoto.png",
+        "codes": "event_defeat_gamefreak_morimoto"
+    },
+    {
+        "name": "Defeat GAME FREAK Nishino",
+        "type": "toggle",
+        "img": "images/events/event_defeat_gamefreak_nishino.png",
+        "codes": "event_defeat_gamefreak_nishino"
+    },
+    {
+        "name": "Defeat N",
+        "type": "toggle",
+        "img": "images/events/event_defeat_n.png",
+        "codes": "event_defeat_n"
+    },
+    {
+        "name": "Defeat Colress",
+        "type": "toggle",
+        "img": "images/events/event_defeat_colress.png",
+        "codes": "event_defeat_colress"
+    },
+    {
+        "name": "Defeat the League Rematch",
+        "type": "toggle",
+        "img": "images/events/event_defeat_league_rematch.png",
+        "codes": "event_defeat_league_rematch"
+    },
+    {
+        "name": "Defeat Benga",
+        "type": "toggle",
+        "img": "images/events/event_defeat_benga.png",
+        "codes": "event_defeat_benga"
+    },
+    {
+        "name": "Defeat or Catch Volcarona",
+        "type": "toggle",
+        "img": "images/events/event_catch_volcarona.png",
+        "codes": "event_catch_volcarona"
+    },
+    {
+        "name": "Defeat or Catch Haxorus",
+        "type": "toggle",
+        "img": "images/events/event_catch_haxorus.png",
+        "codes": "event_catch_haxorus"
+    },
+    {
+        "name": "Defeat or Catch Cobalion",
+        "type": "toggle",
+        "img": "images/events/event_catch_cobalion.png",
+        "codes": "event_catch_cobalion"
+    },
+    {
+        "name": "Defeat or Catch Virizion",
+        "type": "toggle",
+        "img": "images/events/event_catch_virizion.png",
+        "codes": "event_catch_virizion"
+    },
+    {
+        "name": "Defeat or Catch Terrakion",
+        "type": "toggle",
+        "img": "images/events/event_catch_terrakion.png",
+        "codes": "event_catch_terrakion"
+    },
+    {
+        "name": "Defeat or Catch Kyurem",
+        "type": "toggle",
+        "img": "images/events/event_catch_kyurem.png",
+        "codes": "event_catch_kyurem"
+    },
+    {
+        "name": "Defeat or Catch Zekrom/Reshiram",
+        "type": "toggle",
+        "img": "images/events/event_catch_zekrom_reshiram.png",
+        "codes": "event_catch_zekrom_reshiram"
+    },
+    {
+        "name": "Defeat or Catch Mesprit",
+        "type": "toggle",
+        "img": "images/events/event_catch_mesprit.png",
+        "codes": "event_catch_mesprit"
+    },
+    {
+        "name": "Defeat or Catch Azelf",
+        "type": "toggle",
+        "img": "images/events/event_catch_azelf.png",
+        "codes": "event_catch_azelf"
+    },
+    {
+        "name": "Defeat or Catch Uxie",
+        "type": "toggle",
+        "img": "images/events/event_catch_uxie.png",
+        "codes": "event_catch_uxie"
+    },
+    {
+        "name": "Defeat or Catch Heatran",
+        "type": "toggle",
+        "img": "images/events/event_catch_heatran.png",
+        "codes": "event_catch_heatran"
+    },
+    {
+        "name": "Defeat or Catch Cresselia",
+        "type": "toggle",
+        "img": "images/events/event_catch_cresselia.png",
+        "codes": "event_catch_cresselia"
+    },
+    {
+        "name": "Defeat or Catch Regirock",
+        "type": "toggle",
+        "img": "images/events/event_catch_regirock.png",
+        "codes": "event_catch_regirock"
+    },
+    {
+        "name": "Defeat or Catch Registeel/Regice",
+        "type": "toggle",
+        "img": "images/events/event_catch_registeel_regice.png",
+        "codes": "event_catch_registeel_regice"
+    },
+    {
+        "name": "Defeat or Catch Latios/Latias",
+        "type": "toggle",
+        "img": "images/events/event_catch_latios_latias.png",
+        "codes": "event_catch_latios_latias"
+    }
+    // doesnt matter in logic yet
+    //{
+    //    "name": "Defeat Cheren",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_cheren.png",
+    //    "codes": "event_defeat_cheren"
+    //},
+    //{
+    //    "name": "Defeat Roxie",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_roxie.png",
+    //    "codes": "event_defeat_roxie"
+    //},
+    //{
+    //    "name": "Defeat Burgh",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_burgh.png",
+    //    "codes": "event_defeat_burgh"
+    //},
+    //{
+    //    "name": "Defeat Elesa",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_elesa.png",
+    //    "codes": "event_defeat_elesa"
+    //},
+    //{
+    //    "name": "Defeat Clay",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_clay.png",
+    //    "codes": "event_defeat_clay"
+    //},
+    //{
+    //    "name": "Defeat Skyla",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_skyla.png",
+    //    "codes": "event_defeat_skyla"
+    //},
+    //{
+    //    "name": "Defeat Drayden",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_drayden.png",
+    //    "codes": "event_defeat_drayden"
+    //},
+    //{
+    //    "name": "Defeat Marlon",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_marlon.png",
+    //    "codes": "event_defeat_marlon"
+    //},
+    //{
+    //    "name": "Defeat Shauntal",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_shauntal.png",
+    //    "codes": "event_defeat_shauntal"
+    //},
+    //{
+    //    "name": "Defeat Grimsley",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_grimsley.png",
+    //    "codes": "event_defeat_grimsley"
+    //},
+    //{
+    //    "name": "Defeat Caitlin",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_caitlin.png",
+    //    "codes": "event_defeat_caitlin"
+    //},
+    //{
+    //    "name": "Defeat Marshal",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_marshal.png",
+    //    "codes": "event_defeat_marshal"
+    //},
+    //{
+    //    "name": "Clear Floccesy Ranch",
+    //    "type": "toggle",
+    //    "img": "images/events/event_clear_floccesy_ranch.png",
+    //    "codes": "event_clear_floccesy_ranch"
+    //},
+    //{
+    //    "name": "Clear the Castelia Sewers",
+    //    "type": "toggle",
+    //    "img": "images/events/event_clear_castelia_sewers.png",
+    //    "codes": "event_clear_castelia_sewers"
+    //},
+    //{
+    //    "name": "Win the PWT",
+    //    "type": "toggle",
+    //    "img": "images/events/event_win_pwt.png",
+    //    "codes": "event_win_pwt"
+    //},
+    //{
+    //    "name": "Clear Chargestone Cave",
+    //    "type": "toggle",
+    //    "img": "images/events/event_clear_chargestone_cave.png",
+    //    "codes": "event_clear_chargestone_cave"
+    //},
+    //{
+    //    "name": "Ring the Celestial Tower Bell",
+    //    "type": "toggle",
+    //    "img": "images/events/event_celestial_tower_bell.png",
+    //    "codes": "event_celestial_tower_bell"
+    //},
+    //{
+    //    "name": "Clear Reversal Mountain",
+    //    "type": "toggle",
+    //    "img": "images/events/event_clear_reversal_mountain.png",
+    //    "codes": "event_clear_reversal_mountain"
+    //},
+    //{
+    //    "name": "Visit the Strange House",
+    //    "type": "toggle",
+    //    "img": "images/events/event_strange_house.png",
+    //    "codes": "event_strange_house"
+    //},
+    //{
+    //    "name": "Battle the Rival in Undella Town",
+    //    "type": "toggle",
+    //    "img": "images/events/event_undella_rival.png",
+    //    "codes": "event_undella_rival"
+    //},
+    //{
+    //    "name": "Opelucid City Frozen",
+    //    "type": "toggle",
+    //    "img": "images/events/event_opelucid_frozen.png",
+    //    "codes": "event_opelucid_frozen"
+    //},
+    //{
+    //    "name": "Open the Marine Tube",
+    //    "type": "toggle",
+    //    "img": "images/events/event_marine_tube_open.png",
+    //    "codes": "event_marine_tube_open"
+    //},
+    //{
+    //    "name": "Plasma Frigate at Seaside Cave",
+    //    "type": "toggle",
+    //    "img": "images/events/event_plasma_frigate_seaside.png",
+    //    "codes": "event_plasma_frigate_seaside"
+    //},
+    //{
+    //    "name": "Plasma Frigate at the Giant Chasm",
+    //    "type": "toggle",
+    //    "img": "images/events/event_plasma_frigate_chasm.png",
+    //    "codes": "event_plasma_frigate_chasm"
+    //},
+    //{
+    //    "name": "Defeat Kyurem (Black/White)",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_kyurem_black_white.png",
+    //    "codes": "event_defeat_kyurem_black_white"
+    //},
+    //{
+    //    "name": "Defeat Hugh at Victory Road",
+    //    "type": "toggle",
+    //    "img": "images/events/event_defeat_hugh_victory_road.png",
+    //    "codes": "event_defeat_hugh_victory_road"
+    //},
+    //{
+    //    "name": "Defeat or Catch Regigigas",
+    //    "type": "toggle",
+    //    "img": "images/events/event_catch_regigigas.png",
+    //    "codes": "event_catch_regigigas"
+    //},
+]

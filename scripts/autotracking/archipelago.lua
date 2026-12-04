@@ -294,10 +294,14 @@ end
 
 function updateEvents(chunk, value)
     if value ~= nil then
+        local states = {}
         for bit, code in pairs(FLAG_EVENT_CODES) do
             if bit // 32 == chunk then
-                Tracker:FindObjectForCode(code).Active = ((value >> (bit % 32)) & 1) == 1
+                states[code] = states[code] or ((value >> (bit % 32)) & 1) == 1
             end
+        end
+        for code, state in pairs(states) do
+            Tracker:FindObjectForCode(code).Active = state
         end
     end
 end

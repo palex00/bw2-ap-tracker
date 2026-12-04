@@ -1,1 +1,241 @@
-[]
+[
+    {
+        "name": "Basic Badge",
+        "type": "toggle",
+        "img": "images/items/basicbadge.png",
+        "codes": "basicbadge"
+    },
+    {
+        "name": "Toxic Badge",
+        "type": "toggle",
+        "img": "images/items/toxicbadge.png",
+        "codes": "toxicbadge"
+    },
+    {
+        "name": "Insect Badge",
+        "type": "toggle",
+        "img": "images/items/insectbadge.png",
+        "codes": "insectbadge"
+    },
+    {
+        "name": "Bolt Badge",
+        "type": "toggle",
+        "img": "images/items/boltbadge.png",
+        "codes": "boltbadge"
+    },
+    {
+        "name": "Quake Badge",
+        "type": "toggle",
+        "img": "images/items/quakebadge.png",
+        "codes": "quakebadge"
+    },
+    {
+        "name": "Jet Badge",
+        "type": "toggle",
+        "img": "images/items/jetbadge.png",
+        "codes": "jetbadge"
+    },
+    {
+        "name": "Legend Badge",
+        "type": "toggle",
+        "img": "images/items/legendbadge.png",
+        "codes": "legendbadge"
+    },
+    {
+        "name": "Wave Badge",
+        "type": "toggle",
+        "img": "images/items/wavebadge.png",
+        "codes": "wavebadge"
+    },
+    {
+        "name": "HM01 Cut",
+        "type": "toggle",
+        "img": "images/items/hm01cut.png",
+        "codes": "hm01cut"
+    },
+    {
+        "name": "HM02 Fly",
+        "type": "toggle",
+        "img": "images/items/hm02fly.png",
+        "codes": "hm02fly"
+    },
+    {
+        "name": "HM03 Surf",
+        "type": "toggle",
+        "img": "images/items/hm03surf.png",
+        "codes": "hm03surf"
+    },
+    {
+        "name": "HM04 Strength",
+        "type": "toggle",
+        "img": "images/items/hm04strength.png",
+        "codes": "hm04strength"
+    },
+    {
+        "name": "HM05 Waterfall",
+        "type": "toggle",
+        "img": "images/items/hm05waterfall.png",
+        "codes": "hm05waterfall"
+    },
+    {
+        "name": "HM06 Dive",
+        "type": "toggle",
+        "img": "images/items/hm06dive.png",
+        "codes": "hm06dive"
+    },
+    {
+        "name": "TM70 Flash",
+        "type": "toggle",
+        "img": "images/items/tm70flash.png",
+        "codes": "tm70flash"
+    },
+    {
+        "name": "TMs",
+        "type": "consumable",
+        "min_quantity": 0,
+        "max_quantity": 95,
+        "increment": 1,
+        "initial_quantity": 0,
+        "img": "images/items/tm_case.png",
+        "overlay_background": "#000000",
+        "codes": "tms"
+    },
+    {
+        "name": "Dowsing Machine",
+        "type": "toggle",
+        "img": "images/items/dowsingmachine.png",
+        "codes": "dowsingmachine"
+    },
+    {
+        "name": "Super Rod",
+        "type": "toggle",
+        "img": "images/items/superrod.png",
+        "codes": "superrod"
+    },
+    {
+        "name": "Colress MCHN",
+        "type": "toggle",
+        "img": "images/items/colressmchn.png",
+        "codes": "colressmchn"
+    },
+    {
+        "name": "Plasma Card",
+        "type": "toggle",
+        "img": "images/items/plasmacard.png",
+        "codes": "plasmacard"
+    },
+    {
+        "name": "Card Key",
+        "type": "toggle",
+        "img": "images/items/cardkey.png",
+        "codes": "cardkey"
+    },
+    {
+        "name": "DNA Splicers",
+        "type": "toggle",
+        "img": "images/items/dnasplicers.png",
+        "codes": "dnasplicers"
+    },
+    {
+        "name": "Lunar Wing",
+        "type": "toggle",
+        "img": "images/items/lunarwing.png",
+        "codes": "lunarwing"
+    },
+    {
+        "name": "Magma Stone",
+        "type": "toggle",
+        "img": "images/items/magmastone.png",
+        "codes": "magmastone"
+    },
+    {
+        "name": "Permit",
+        "type": "toggle",
+        "img": "images/items/permit.png",
+        "codes": "permit"
+    },
+    {
+        "name": "Grubby Hanky",
+        "type": "toggle",
+        "img": "images/items/grubbyhanky.png",
+        "codes": "grubbyhanky"
+    },
+    {
+        "name": "Light Stone/Dark Stone",
+        "type": "toggle",
+        "img": "images/items/lightdarkstone.png",
+        "codes": "lightdarkstone"
+    },
+    {
+        "name": "Prop Case",
+        "type": "toggle",
+        "img": "images/items/propcase.png",
+        "codes": "propcase"
+    },
+    {
+        "name": "Sunday",
+        "type": "toggle",
+        "img": "images/items/sunday.png",
+        "codes": "sunday"
+    },
+    {
+        "name": "Monday",
+        "type": "toggle",
+        "img": "images/items/monday.png",
+        "codes": "monday"
+    },
+    {
+        "name": "Tuesday",
+        "type": "toggle",
+        "img": "images/items/tuesday.png",
+        "codes": "tuesday"
+    },
+    {
+        "name": "Wednesday",
+        "type": "toggle",
+        "img": "images/items/wednesday.png",
+        "codes": "wednesday"
+    },
+    {
+        "name": "Thursday",
+        "type": "toggle",
+        "img": "images/items/thursday.png",
+        "codes": "thursday"
+    },
+    {
+        "name": "Friday",
+        "type": "toggle",
+        "img": "images/items/friday.png",
+        "codes": "friday"
+    },
+    {
+        "name": "Saturday",
+        "type": "toggle",
+        "img": "images/items/saturday.png",
+        "codes": "saturday"
+    },
+    {
+        "name": "Spring",
+        "type": "toggle",
+        "img": "images/items/spring.png",
+        "codes": "spring"
+    },
+    {
+        "name": "Summer",
+        "type": "toggle",
+        "img": "images/items/summer.png",
+        "codes": "summer"
+    },
+    {
+        "name": "Autumn",
+        "type": "toggle",
+        "img": "images/items/autumn.png",
+        "codes": "autumn"
+    },
+    {
+        "name": "Winter",
+        "type": "toggle",
+        "img": "images/items/winter.png",
+        "codes": "winter"
+    }
+]

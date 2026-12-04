@@ -33,7 +33,7 @@ ScriptHost:AddWatchForCode("splitmap", "splitmap", toggle_splitmap)
 ScriptHost:AddWatchForCode("hint_tracking", "hint_tracking", toggleHints)
 
 -- Event Location Syncs
-for _, code in pairs(FLAG_EVENT_CODES) do
+for _, code in ipairs(HOSTED_EVENT_CODES) do
     ScriptHost:AddWatchForCode(code, code, syncHostedFromBase)
     ScriptHost:AddWatchForCode(code.."_hosted", code.."_hosted", syncBaseFromHosted)
 end

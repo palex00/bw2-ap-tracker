@@ -6,16 +6,79 @@
         "content": [
             {
                 "type": "array",
-                "orientation": "horizontal",
+                "orientation": "vertical",
                 "margin": "0,0",
                 "content": [
                     {
                         "type": "itemgrid",
+                        "margin": "5,5,5,0",
+                        "item_margin": "2, 2",
+                        "h_alignment": "center",
+                        "item_height": 54,
+                        "item_width": 32,
+                        "rows": [
+                            [
+                                "basicbadge",
+                                "toxicbadge",
+                                "insectbadge",
+                                "boltbadge",
+                                "quakebadge",
+                                "jetbadge",
+                                "legendbadge",
+                                "wavebadge"
+                            ]
+                        ]
+                    },
+                    {
+                        "type": "itemgrid",
+                        "margin": "5,0,5,5",
                         "item_margin": "2, 2",
                         "h_alignment": "center",
                         "item_height": 32,
                         "item_width": 32,
-                        "rows": []
+                        "rows": [
+                            [
+                                "hm01cut",
+                                "hm02fly",
+                                "hm03surf",
+                                "hm04strength",
+                                "hm05waterfall",
+                                "hm06dive",
+                                "tm70flash",
+                                "tms"
+                            ],
+                            [
+                                "dowsingmachine",
+                                "superrod",
+                                "colressmchn",
+                                "plasmacard",
+                                "cardkey",
+                                "dnasplicers"
+                            ],
+                            [
+                                "lunarwing",
+                                "magmastone",
+                                "permit",
+                                "grubbyhanky",
+                                "lightdarkstone",
+                                "propcase"
+                            ],
+                            [
+                                "sunday",
+                                "monday",
+                                "tuesday",
+                                "wednesday",
+                                "thursday",
+                                "friday",
+                                "saturday"
+                            ],
+                            [
+                                "spring",
+                                "summer",
+                                "autumn",
+                                "winter"
+                            ]
+                        ]
                     }
                 ]
             }
@@ -33,13 +96,78 @@
                 "content": [
                     {
                         "type": "itemgrid",
+                        "margin": "5,5,5,0",
+                        "item_margin": "2, 2",
+                        "h_alignment": "center",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 54,
+                        "item_width": 32,
+                        "rows": [
+                            [
+                                "basicbadge",
+                                "toxicbadge",
+                                "insectbadge",
+                                "boltbadge",
+                                "quakebadge",
+                                "jetbadge",
+                                "legendbadge",
+                                "wavebadge"
+                            ]
+                        ]
+                    },
+                    {
+                        "type": "itemgrid",
+                        "margin": "5,0,5,5",
                         "item_margin": "2, 2",
                         "h_alignment": "center",
                         "item_h_alignment": "center",
                         "item_v_alignment": "center",
                         "item_height": 32,
                         "item_width": 32,
-                        "rows": []
+                        "rows": [
+                            [
+                                "hm01cut",
+                                "hm02fly",
+                                "hm03surf",
+                                "hm04strength",
+                                "hm05waterfall",
+                                "hm06dive",
+                                "tm70flash",
+                                "tms"
+                            ],
+                            [
+                                "dowsingmachine",
+                                "superrod",
+                                "colressmchn",
+                                "plasmacard",
+                                "cardkey",
+                                "dnasplicers"
+                            ],
+                            [
+                                "lunarwing",
+                                "magmastone",
+                                "permit",
+                                "grubbyhanky",
+                                "lightdarkstone",
+                                "propcase"
+                            ],
+                            [
+                                "sunday",
+                                "monday",
+                                "tuesday",
+                                "wednesday",
+                                "thursday",
+                                "friday",
+                                "saturday"
+                            ],
+                            [
+                                "spring",
+                                "summer",
+                                "autumn",
+                                "winter"
+                            ]
+                        ]
                     }
                 ]
             }
