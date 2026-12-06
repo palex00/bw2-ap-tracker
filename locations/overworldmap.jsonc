@@ -552,6 +552,10 @@
             {
                 "name": "GAME FREAK - Defeat Nishino (Event)",
                 "hosted_item": "event_defeat_gamefreak_nishino_hosted"
+            },
+            {
+                "name": "Find the Clowns (Event)",
+                "hosted_item": "event_castelia_clowns_found_hosted"
             }
         ],
         "map_locations": [
@@ -788,6 +792,10 @@
             {
                 "name": "Defeat or Catch Mesprit (Event)",
                 "hosted_item": "event_catch_mesprit_hosted"
+            },
+            {
+                "name": "Ring the Bell (Event)",
+                "hosted_item": "event_celestial_tower_bell_rung_hosted"
             }
         ],
         "map_locations": [
@@ -1877,6 +1885,10 @@
             {
                 "name": "Gym - Ace Trainer Sable in northwest",
                 "item_count": 1
+            },
+            {
+                "name": "Start the Bell Quest (Event)",
+                "hosted_item": "event_humilau_celestial_quest_started_hosted"
             }
         ],
         "map_locations": [
@@ -2316,6 +2328,10 @@
             {
                 "name": "Cash in the TMs (Event)",
                 "hosted_item": "event_tmhm_hunt_hosted"
+            },
+            {
+                "name": "Talk to the Youngster north of the Pokemon Center (Event)",
+                "hosted_item": "event_mistralton_youngster_runway_hosted"
             }
         ],
         "map_locations": [
@@ -2586,6 +2602,10 @@
             {
                 "name": "Team Plasma Grunt outside stadium after defeating Elesa 2",
                 "item_count": 1
+            },
+            {
+                "name": "Musical Theatre - Find the Pansage outside (Event)",
+                "hosted_item": "event_find_musical_theatre_pansage_hosted"
             }
         ],
         "map_locations": [
@@ -4476,7 +4496,7 @@
             },
             {
                 "name": "Meet the Fisherman (Event)",
-                "hosted_item": "event_route_8_fisherman_hosted"
+                "hosted_item": "event_meet_route_8_fisherman_hosted"
             }
         ],
         "map_locations": [
@@ -6598,6 +6618,10 @@
             {
                 "name": "Hoopster Nicolas northwest on basketball court",
                 "item_count": 1
+            },
+            {
+                "name": "Check the Noise in the Room below the Girl (Event)",
+                "hosted_item": "event_village_bridge_room_noise_hosted"
             }
         ],
         "map_locations": [
@@ -6959,6 +6983,10 @@
             {
                 "name": "Gift from girl on platform after talking, finding Pansage outside Musical Theatre, then talking again",
                 "item_count": 1
+            },
+            {
+                "name": "Talk to the Girl on the Platform (Event)",
+                "hosted_item": "event_anville_girl_talk_hosted"
             }
         ],
         "map_locations": [
@@ -7155,6 +7183,10 @@
             {
                 "name": "Gift from runner after bridge quest",
                 "item_count": 1
+            },
+            {
+                "name": "Clear the Runner Quest (Event)",
+                "hosted_item": "event_skyarrow_bridge_quest_cleared_hosted"
             }
         ],
         "map_locations": [

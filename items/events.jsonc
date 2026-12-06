@@ -8,8 +8,56 @@
     {
         "name": "Meet the Fisherman on Route 8",
         "type": "toggle",
-        "img": "images/events/event_route_8_fisherman.png",
-        "codes": "event_route_8_fisherman"
+        "img": "images/events/event_meet_route_8_fisherman.png",
+        "codes": "event_meet_route_8_fisherman"
+    },
+    {
+        "name": "Talk to the Youngster in Mistralton City",
+        "type": "toggle",
+        "img": "images/events/event_mistralton_youngster_runway.png",
+        "codes": "event_mistralton_youngster_runway"
+    },
+    {
+        "name": "Check the Noise on Village Bridge",
+        "type": "toggle",
+        "img": "images/events/event_village_bridge_room_noise.png",
+        "codes": "event_village_bridge_room_noise"
+    },
+    {
+        "name": "Talk to the Girl in Anville Town",
+        "type": "toggle",
+        "img": "images/events/event_anville_girl_talk.png",
+        "codes": "event_anville_girl_talk"
+    },
+    {
+        "name": "Find the Pansage at the Musical Theatre",
+        "type": "toggle",
+        "img": "images/events/event_find_musical_theatre_pansage.png",
+        "codes": "event_find_musical_theatre_pansage"
+    },
+    {
+        "name": "Find the Clowns in Castelia City",
+        "type": "toggle",
+        "img": "images/events/event_castelia_clowns_found.png",
+        "codes": "event_castelia_clowns_found"
+    },
+    {
+        "name": "Start the Bell Quest in Humilau City",
+        "type": "toggle",
+        "img": "images/events/event_humilau_celestial_quest_started.png",
+        "codes": "event_humilau_celestial_quest_started"
+    },
+    {
+        "name": "Ring the Celestial Tower Bell",
+        "type": "toggle",
+        "img": "images/events/event_celestial_tower_bell_rung.png",
+        "codes": "event_celestial_tower_bell_rung"
+    },
+    {
+        "name": "Clear the Skyarrow Bridge Runner Quest",
+        "type": "toggle",
+        "img": "images/events/event_skyarrow_bridge_quest_cleared.png",
+        "codes": "event_skyarrow_bridge_quest_cleared"
     },
     {
         "name": "Cash in the TMs at Mistralton",
