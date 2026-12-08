@@ -1,1 +1,984 @@
-[]
+[
+    {
+        "name": "abundant_shrine",
+        "access_rules": [
+            "@route_14_waterfall",
+            "@abundant_shrine_water, hm03surf"
+        ]
+    },
+    {
+        "name": "abundant_shrine_water",
+        "access_rules": [
+            "@abundant_shrine, hm03surf"
+        ]
+    },
+    {
+        "name": "abyssal_ruins",
+        "access_rules": [
+            "@undella_bay, hm03surf, hm06dive"
+        ]
+    },
+    {
+        "name": "accumula_town",
+        "access_rules": [
+            "@route_2",
+            "@route_1"
+        ]
+    },
+    {
+        "name": "anville_town",
+        "access_rules": [
+            "@gear_station"
+        ]
+    },
+    {
+        "name": "aspertia_city",
+        "access_rules": [
+            ""
+        ]
+    },
+    {
+        "name": "aspertia_gate",
+        "access_rules": [
+            "@aspertia_city"
+        ]
+    },
+    {
+        "name": "aspertia_gym",
+        "access_rules": [
+            "@aspertia_city"
+        ]
+    },
+    {
+        "name": "battle_subway",
+        "access_rules": [
+            "@gear_station"
+        ]
+    },
+    {
+        "name": "black_city",
+        "access_rules": [
+            "@route_14, event_defeat_iris",
+            "@route_15"
+        ]
+    },
+    {
+        "name": "castelia_city",
+        "access_rules": [
+            "@virbank_city, toxicbadge",
+            "@castelia_gym",
+            "@castelia_sewers",
+            "@castelia_gate",
+            "@skyarrow_bridge, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "castelia_city_back_alley",
+        "access_rules": [
+            "@castelia_sewers_water"
+        ]
+    },
+    {
+        "name": "castelia_gate",
+        "access_rules": [
+            "@castelia_city",
+            "@route_4"
+        ]
+    },
+    {
+        "name": "castelia_gym",
+        "access_rules": [
+            "@castelia_city"
+        ]
+    },
+    {
+        "name": "castelia_sewers",
+        "access_rules": [
+            "@castelia_city",
+            "@castelia_sewers_dry_spring_summer",
+            "@castelia_sewers_dry_autumn_winter",
+            "@castelia_sewers_water",
+            "@relic_passage_castelia"
+        ]
+    },
+    {
+        "name": "castelia_sewers_dry_autumn_winter",
+        "access_rules": [
+            "@castelia_sewers, autumn",
+            "@castelia_sewers, winter"
+        ]
+    },
+    {
+        "name": "castelia_sewers_dry_spring_summer",
+        "access_rules": [
+            "@castelia_sewers, spring",
+            "@castelia_sewers, summer"
+        ]
+    },
+    {
+        "name": "castelia_sewers_water",
+        "access_rules": [
+            "@castelia_sewers, hm03surf, spring",
+            "@castelia_sewers, hm03surf, summer",
+            "@castelia_city_back_alley"
+        ]
+    },
+    {
+        "name": "celestial_tower",
+        "access_rules": [
+            "@route_7"
+        ]
+    },
+    {
+        "name": "chargestone_cave",
+        "access_rules": [
+            "@route_6",
+            "@chargestone_cave_past_bridge, quakebadge",
+            "@chargestone_cave_north, quakebadge"
+        ]
+    },
+    {
+        "name": "chargestone_cave_north",
+        "access_rules": [
+            "@chargestone_cave, quakebadge",
+            "@chargestone_cave_past_bridge, quakebadge",
+            "@mistralton_city"
+        ]
+    },
+    {
+        "name": "chargestone_cave_past_bridge",
+        "access_rules": [
+            "@chargestone_cave, quakebadge",
+            "@chargestone_cave_north, quakebadge"
+        ]
+    },
+    {
+        "name": "clay_tunnel",
+        "access_rules": [
+            "@clay_tunnel_driftveil_side, hm04strength",
+            "@clay_tunnel_surf, hm03surf",
+            "@clay_tunnel_strength, hm04strength",
+            "@twist_mountain, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "clay_tunnel_driftveil_side",
+        "access_rules": [
+            "@driftveil_city, event_defeat_iris",
+            "@clay_tunnel, hm04strength"
+        ]
+    },
+    {
+        "name": "clay_tunnel_strength",
+        "access_rules": [
+            "@clay_tunnel, hm04strength"
+        ]
+    },
+    {
+        "name": "clay_tunnel_surf",
+        "access_rules": [
+            "@clay_tunnel, hm03surf"
+        ]
+    },
+    {
+        "name": "desert_resort",
+        "access_rules": [
+            "@route_4_north",
+            "@relic_castle"
+        ]
+    },
+    {
+        "name": "dragonspiral_tower",
+        "access_rules": [
+            "@icirrus_city"
+        ]
+    },
+    {
+        "name": "dreamyard",
+        "access_rules": [
+            "@striaton_city",
+            "@dreamyard_cut_area, hm01cut"
+        ]
+    },
+    {
+        "name": "dreamyard_cut_area",
+        "access_rules": [
+            "@dreamyard, hm01cut"
+        ]
+    },
+    {
+        "name": "driftveil_city",
+        "access_rules": [
+            "@driftveil_drawbridge",
+            "@driftveil_gym",
+            "@clay_tunnel_driftveil_side, event_defeat_iris",
+            "@pwt",
+            "@route_6"
+        ]
+    },
+    {
+        "name": "driftveil_drawbridge",
+        "access_rules": [
+            "@route_5, boltbadge",
+            "@driftveil_city"
+        ]
+    },
+    {
+        "name": "driftveil_gym",
+        "access_rules": [
+            "@driftveil_city"
+        ]
+    },
+    {
+        "name": "floccesy_ranch",
+        "access_rules": [
+            "@route_20"
+        ]
+    },
+    {
+        "name": "floccesy_town",
+        "access_rules": [
+            "@route_19",
+            "@route_20"
+        ]
+    },
+    {
+        "name": "floccesy_town_autumn_ledge",
+        "access_rules": [
+            "@route_20, autumn"
+        ]
+    },
+    {
+        "name": "gear_station",
+        "access_rules": [
+            "@nimbasa_city",
+            "@battle_subway",
+            "@anville_town"
+        ]
+    },
+    {
+        "name": "giant_chasm",
+        "access_rules": [
+            "@route_22, plasmacard",
+            "@plasma_frigate",
+            "@giant_chasm_post_frigate",
+            "@route_23, dnasplicers"
+        ]
+    },
+    {
+        "name": "giant_chasm_post_frigate",
+        "access_rules": [
+            "@giant_chasm"
+        ]
+    },
+    {
+        "name": "guidance_chamber",
+        "access_rules": [
+            "@mistralton_cave, hm04strength"
+        ]
+    },
+    {
+        "name": "humilau_city",
+        "access_rules": [
+            "@route_21, hm03surf",
+            "@humilau_gym",
+            "@marine_tube, legendbadge",
+            "@route_22"
+        ]
+    },
+    {
+        "name": "humilau_gym",
+        "access_rules": [
+            "@humilau_city"
+        ]
+    },
+    {
+        "name": "icirrus_city",
+        "access_rules": [
+            "@twist_mountain",
+            "@dragonspiral_tower",
+            "@moor_of_icirrus"
+        ]
+    },
+    {
+        "name": "lacunosa_town",
+        "access_rules": [
+            "@route_13",
+            "@route_12"
+        ]
+    },
+    {
+        "name": "lentimas_town",
+        "access_rules": [
+            "@mistralton_city, jetbadge",
+            "@reversal_mountain"
+        ]
+    },
+    {
+        "name": "lostlorn_forest",
+        "access_rules": [
+            "@route_16",
+            "@lostlorn_forest_waterfall, hm03surf, hm05waterfall"
+        ]
+    },
+    {
+        "name": "lostlorn_forest_waterfall",
+        "access_rules": [
+            "@lostlorn_forest, hm03surf, hm05waterfall"
+        ]
+    },
+    {
+        "name": "marine_tube",
+        "access_rules": [
+            "@humilau_city, legendbadge",
+            "@undella_town, legendbadge"
+        ]
+    },
+    {
+        "name": "mistralton_cave",
+        "access_rules": [
+            "@route_6, ^$flash, hm03surf, hm04strength",
+            "@guidance_chamber"
+        ]
+    },
+    {
+        "name": "mistralton_city",
+        "access_rules": [
+            "@chargestone_cave_north",
+            "@mistralton_gym",
+            "@route_7",
+            "@lentimas_town, jetbadge",
+            "@nature_preserve"
+        ]
+    },
+    {
+        "name": "mistralton_gym",
+        "access_rules": [
+            "@mistralton_city"
+        ]
+    },
+    {
+        "name": "moor_of_icirrus",
+        "access_rules": [
+            "@icirrus_city",
+            "@moor_of_icirrus_strength, hm04strength",
+            "@route_8"
+        ]
+    },
+    {
+        "name": "moor_of_icirrus_strength",
+        "access_rules": [
+            "@moor_of_icirrus, hm04strength"
+        ]
+    },
+    {
+        "name": "musical_theater",
+        "access_rules": [
+            "@nimbasa_city"
+        ]
+    },
+    {
+        "name": "nacrene_city",
+        "access_rules": [
+            "@pinwheel_forest_outside",
+            "@route_3"
+        ]
+    },
+    {
+        "name": "nature_preserve",
+        "access_rules": [
+            "@mistralton_city, jetbadge, permit"
+        ]
+    },
+    {
+        "name": "nimbasa_city",
+        "access_rules": [
+            "@route_4_north",
+            "@nimbasa_gym",
+            "@route_5",
+            "@route_16",
+            "@gear_station",
+            "@musical_theater"
+        ]
+    },
+    {
+        "name": "nimbasa_gym",
+        "access_rules": [
+            "@nimbasa_city"
+        ]
+    },
+    {
+        "name": "ns_castle",
+        "access_rules": [
+            "@pokemon_league, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "nuvema_town",
+        "access_rules": [
+            "@route_1"
+        ]
+    },
+    {
+        "name": "opelucid_city",
+        "access_rules": [
+            "@route_9",
+            "@opelucid_gym",
+            "@route_11"
+        ]
+    },
+    {
+        "name": "opelucid_gym",
+        "access_rules": [
+            "@opelucid_city"
+        ]
+    },
+    {
+        "name": "p2_laboratory",
+        "access_rules": [
+            "@route_18, hm03surf",
+            "@plasma_frigate_p2_laboratory"
+        ]
+    },
+    {
+        "name": "pinwheel_forest",
+        "access_rules": [
+            "@skyarrow_bridge",
+            "@pinwheel_forest_outside"
+        ]
+    },
+    {
+        "name": "pinwheel_forest_outside",
+        "access_rules": [
+            "@pinwheel_forest",
+            "@nacrene_city"
+        ]
+    },
+    {
+        "name": "plasma_frigate",
+        "access_rules": [
+            "@giant_chasm"
+        ]
+    },
+    {
+        "name": "plasma_frigate_p2_laboratory",
+        "access_rules": [
+            "@p2_laboratory"
+        ]
+    },
+    {
+        "name": "plasma_frigate_pwt",
+        "access_rules": [
+            "@pwt"
+        ]
+    },
+    {
+        "name": "plasma_frigate_route_21",
+        "access_rules": [
+            "@seaside_cave, colressmchn"
+        ]
+    },
+    {
+        "name": "pokemon_league",
+        "access_rules": [
+            "@victory_road_strength",
+            "@ns_castle, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "pwt",
+        "access_rules": [
+            "@relic_passage",
+            "@driftveil_city",
+            "@plasma_frigate_pwt"
+        ]
+    },
+    {
+        "name": "relic_castle",
+        "access_rules": [
+            "@desert_resort"
+        ]
+    },
+    {
+        "name": "relic_castle_volcarona",
+        "access_rules": [
+            "@relic_passage"
+        ]
+    },
+    {
+        "name": "relic_passage",
+        "access_rules": [
+            "@pwt",
+            "@relic_passage_strength, hm04strength",
+            "@relic_castle_volcarona"
+        ]
+    },
+    {
+        "name": "relic_passage_castelia",
+        "access_rules": [
+            "@castelia_sewers",
+            "@relic_passage"
+        ]
+    },
+    {
+        "name": "relic_passage_strength",
+        "access_rules": [
+            "@relic_passage, hm04strength"
+        ]
+    },
+    {
+        "name": "reversal_mountain",
+        "access_rules": [
+            "@lentimas_town",
+            "@strange_house",
+            "@undella_town"
+        ]
+    },
+    {
+        "name": "route_1",
+        "access_rules": [
+            "@accumula_town",
+            "@nuvema_town",
+            "@route_1_water, hm03surf"
+        ]
+    },
+    {
+        "name": "route_11",
+        "access_rules": [
+            "@village_bridge",
+            "@route_11_waterfall, hm03surf, hm05waterfall",
+            "@opelucid_city"
+        ]
+    },
+    {
+        "name": "route_11_waterfall",
+        "access_rules": [
+            "@route_11, hm03surf, hm05waterfall"
+        ]
+    },
+    {
+        "name": "route_12",
+        "access_rules": [
+            "@lacunosa_town",
+            "@village_bridge"
+        ]
+    },
+    {
+        "name": "route_13",
+        "access_rules": [
+            "@undella_town",
+            "@lacunosa_town",
+            "@giant_chasm, hm04strength"
+        ]
+    },
+    {
+        "name": "route_14",
+        "access_rules": [
+            "@undella_town",
+            "@route_14_waterfall, hm03surf, hm05waterfall",
+            "@black_city, event_defeat_iris",
+            "@white_forest, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "route_14_waterfall",
+        "access_rules": [
+            "@route_14, hm03surf, hm05waterfall",
+            "@abundant_shrine"
+        ]
+    },
+    {
+        "name": "route_15",
+        "access_rules": [
+            "@black_city",
+            "@white_forest",
+            "@route_16, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "route_16",
+        "access_rules": [
+            "@nimbasa_city",
+            "@lostlorn_forest",
+            "@route_15, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "route_17",
+        "access_rules": [
+            "@route_1_water",
+            "@route_18, hm03surf"
+        ]
+    },
+    {
+        "name": "route_18",
+        "access_rules": [
+            "@route_17, hm03surf",
+            "@route_18_strength_area, hm04strength",
+            "@p2_laboratory, hm03surf"
+        ]
+    },
+    {
+        "name": "route_18_strength_area",
+        "access_rules": [
+            "@route_18, hm04strength"
+        ]
+    },
+    {
+        "name": "route_19",
+        "access_rules": [
+            "@aspertia_city",
+            "@floccesy_town"
+        ]
+    },
+    {
+        "name": "route_1_water",
+        "access_rules": [
+            "@route_1, hm03surf",
+            "@route_17"
+        ]
+    },
+    {
+        "name": "route_2",
+        "access_rules": [
+            "@striaton_city",
+            "@accumula_town"
+        ]
+    },
+    {
+        "name": "route_20",
+        "access_rules": [
+            "@floccesy_town",
+            "@floccesy_town_autumn_ledge, autumn",
+            "@floccesy_ranch",
+            "@route_20_north, basicbadge"
+        ]
+    },
+    {
+        "name": "route_20_autumn_islands",
+        "access_rules": [
+            "@route_20_north, autumn, hm03surf",
+            "@route_20_waterfall, hm03surf, hm05waterfall"
+        ]
+    },
+    {
+        "name": "route_20_north",
+        "access_rules": [
+            "@route_20, basicbadge",
+            "@route_20_autumn_islands, autumn, hm03surf",
+            "@virbank_city"
+        ]
+    },
+    {
+        "name": "route_20_waterfall",
+        "access_rules": [
+            "@route_20_autumn_islands, hm03surf, hm05waterfall"
+        ]
+    },
+    {
+        "name": "route_21",
+        "access_rules": [
+            "@seaside_cave",
+            "@humilau_city, hm03surf"
+        ]
+    },
+    {
+        "name": "route_22",
+        "access_rules": [
+            "@humilau_city",
+            "@giant_chasm, plasmacard"
+        ]
+    },
+    {
+        "name": "route_23",
+        "access_rules": [
+            "@giant_chasm, dnasplicers",
+            "@route_23_cut_area, hm01cut",
+            "@victory_road, $badges|8"
+        ]
+    },
+    {
+        "name": "route_23_cut_area",
+        "access_rules": [
+            "@route_23, hm01cut",
+            "@route_23_strength_area, hm04strength"
+        ]
+    },
+    {
+        "name": "route_23_strength_area",
+        "access_rules": [
+            "@route_23_cut_area, hm04strength"
+        ]
+    },
+    {
+        "name": "route_3",
+        "access_rules": [
+            "@nacrene_city",
+            "@route_3_water, hm03surf",
+            "@wellspring_cave",
+            "@striaton_city"
+        ]
+    },
+    {
+        "name": "route_3_water",
+        "access_rules": [
+            "@route_3, hm03surf"
+        ]
+    },
+    {
+        "name": "route_4",
+        "access_rules": [
+            "@castelia_gate",
+            "@route_4_north, insectbadge"
+        ]
+    },
+    {
+        "name": "route_4_north",
+        "access_rules": [
+            "@route_4, insectbadge",
+            "@desert_resort",
+            "@nimbasa_city"
+        ]
+    },
+    {
+        "name": "route_5",
+        "access_rules": [
+            "@nimbasa_city",
+            "@driftveil_drawbridge, boltbadge"
+        ]
+    },
+    {
+        "name": "route_6",
+        "access_rules": [
+            "@driftveil_city",
+            "@route_6_water, hm03surf",
+            "@mistralton_cave",
+            "@chargestone_cave"
+        ]
+    },
+    {
+        "name": "route_6_water",
+        "access_rules": [
+            "@route_6, hm03surf"
+        ]
+    },
+    {
+        "name": "route_7",
+        "access_rules": [
+            "@mistralton_city",
+            "@celestial_tower",
+            "@twist_mountain, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "route_8",
+        "access_rules": [
+            "@moor_of_icirrus",
+            "@tubeline_bridge, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "route_9",
+        "access_rules": [
+            "@tubeline_bridge, event_defeat_iris",
+            "@shopping_mall",
+            "@opelucid_city"
+        ]
+    },
+    {
+        "name": "seaside_cave",
+        "access_rules": [
+            "@undella_bay, colressmchn, hm03surf",
+            "@undella_bay, hm03surf, legendbadge",
+            "@route_21",
+            "@plasma_frigate_route_21"
+        ]
+    },
+    {
+        "name": "shopping_mall",
+        "access_rules": [
+            "@route_9"
+        ]
+    },
+    {
+        "name": "skyarrow_bridge",
+        "access_rules": [
+            "@castelia_city, event_defeat_iris",
+            "@pinwheel_forest"
+        ]
+    },
+    {
+        "name": "strange_house",
+        "access_rules": [
+            "@reversal_mountain"
+        ]
+    },
+    {
+        "name": "striaton_city",
+        "access_rules": [
+            "@route_3",
+            "@dreamyard",
+            "@route_2"
+        ]
+    },
+    {
+        "name": "tubeline_bridge",
+        "access_rules": [
+            "@route_8, event_defeat_iris",
+            "@route_9, event_defeat_iris"
+        ]
+    },
+    {
+        "name": "twist_mountain",
+        "access_rules": [
+            "@clay_tunnel, event_defeat_iris",
+            "@route_7, event_defeat_iris",
+            "@icirrus_city",
+            "@twist_mountain_non_winter",
+            "@twist_mountain_winter"
+        ]
+    },
+    {
+        "name": "twist_mountain_non_winter",
+        "access_rules": [
+            "@twist_mountain, autumn",
+            "@twist_mountain, spring",
+            "@twist_mountain, summer"
+        ]
+    },
+    {
+        "name": "twist_mountain_winter",
+        "access_rules": [
+            "@twist_mountain, winter"
+        ]
+    },
+    {
+        "name": "undella_bay",
+        "access_rules": [
+            "@undella_town, hm03surf",
+            "@seaside_cave, hm03surf",
+            "@abyssal_ruins, hm03surf, hm06dive"
+        ]
+    },
+    {
+        "name": "undella_town",
+        "access_rules": [
+            "@reversal_mountain",
+            "@undella_bay, hm03surf",
+            "@marine_tube, legendbadge",
+            "@route_13",
+            "@route_14"
+        ]
+    },
+    {
+        "name": "victory_road",
+        "access_rules": [
+            "@route_23, $badges|8",
+            "@victory_road_strength, hm04strength"
+        ]
+    },
+    {
+        "name": "victory_road_dark_cave",
+        "access_rules": [
+            "@victory_road_strength, ^$flash"
+        ]
+    },
+    {
+        "name": "victory_road_grove",
+        "access_rules": [
+            "@victory_road_strength, hm01cut"
+        ]
+    },
+    {
+        "name": "victory_road_strength",
+        "access_rules": [
+            "@victory_road, hm04strength",
+            "@victory_road_grove, hm01cut",
+            "@victory_road_dark_cave, ^$flash",
+            "@victory_road_waterfall, hm03surf, hm05waterfall",
+            "@pokemon_league"
+        ]
+    },
+    {
+        "name": "victory_road_waterfall",
+        "access_rules": [
+            "@victory_road_strength, hm03surf, hm05waterfall"
+        ]
+    },
+    {
+        "name": "village_bridge",
+        "access_rules": [
+            "@route_12",
+            "@route_11"
+        ]
+    },
+    {
+        "name": "virbank_city",
+        "access_rules": [
+            "@route_20_north",
+            "@virbank_gym",
+            "@virbank_gate",
+            "@virbank_complex_entrance",
+            "@virbank_complex",
+            "@castelia_city, toxicbadge"
+        ]
+    },
+    {
+        "name": "virbank_complex",
+        "access_rules": [
+            "@virbank_city"
+        ]
+    },
+    {
+        "name": "virbank_complex_entrance",
+        "access_rules": [
+            "@virbank_city",
+            "@virbank_complex_inside"
+        ]
+    },
+    {
+        "name": "virbank_complex_inside",
+        "access_rules": [
+            "@virbank_complex_entrance"
+        ]
+    },
+    {
+        "name": "virbank_gate",
+        "access_rules": [
+            "@virbank_city"
+        ]
+    },
+    {
+        "name": "virbank_gym",
+        "access_rules": [
+            "@virbank_city"
+        ]
+    },
+    {
+        "name": "wellspring_cave",
+        "access_rules": [
+            "@route_3",
+            "@wellspring_cave_clay_tunnel_side, hm03surf"
+        ]
+    },
+    {
+        "name": "wellspring_cave_b1f",
+        "access_rules": [
+            "@wellspring_cave_clay_tunnel_side, ^$flash"
+        ]
+    },
+    {
+        "name": "wellspring_cave_clay_tunnel_side",
+        "access_rules": [
+            "@wellspring_cave, hm03surf",
+            "@wellspring_cave_b1f, ^$flash"
+        ]
+    },
+    {
+        "name": "white_forest",
+        "access_rules": [
+            "@route_14, event_defeat_iris",
+            "@route_15"
+        ]
+    }
+]

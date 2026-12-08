@@ -279,7 +279,7 @@ LOCATION_MAPPING = {
 	[100295] = {"@Dreamyard/North - Item in the patch of tall grass in the west"},
 	[100296] = {"@Dreamyard/South - Item west of the western stairs, in between the wall and the trees"},
 	[100297] = {"@Dreamyard/Basement - Item south of the northeast stairs"},
-	[100298] = {"@Dreamyard/North - Item in the northwest corner, accessible from the southwestern stairs in the ruins"},
+	[100298] = {"@Dreamyard/Basement - Item in the northwest corner, accessible from the southwestern stairs in the ruins"},
 	[100299] = {"@Dreamyard/Basement - Item in the southwest corner"},
 	[200041] = {"@Dreamyard/South - Hidden item northwest of the eastern stairs, in front of the furnace"},
 	[200042] = {"@Dreamyard/North - Hidden item in the eastern patch of tall grass in the north, accessible from the southwestern stairs in the ruins"},
@@ -468,7 +468,7 @@ LOCATION_MAPPING = {
 
 	[100224] = {"@Moor of Icirrus/Item in the gap between trees northeast of the entrance (Spring or Summer or Autumn)"},
 	[100225] = {"@Moor of Icirrus/Item south behind the Strength boulder in the west"},
-	[100226] = {"@Moor of Icirrus/Item east of Fisherman in the north (Surf, Winter)"},
+	[100226] = {"@Moor of Icirrus/Item east of Fisherman in the north (Surf)"},
 	[100227] = {"@Moor of Icirrus/Item in the far northeast"},
 	[100228] = {"@Moor of Icirrus/Item southeast of the entrance"},
 	[200161] = {"@Moor of Icirrus/Hidden item on the ground beside trees southwest of Fisherman in the east"},
