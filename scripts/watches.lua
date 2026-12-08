@@ -44,6 +44,19 @@ for _, code in ipairs(HOSTED_VANILLA_CODES) do
     ScriptHost:AddWatchForCode(code.."_hosted", code.."_hosted", syncBaseFromHosted)
 end
 
+-- Goal Counters
+for code, hunt in pairs(HUNT_COUNTERS) do
+    local function update()
+        updateHuntCounter(code)
+    end
+    for name, option in pairs(LIST_CODES[hunt.list].values) do
+        ScriptHost:AddWatchForCode(code .. "_" .. name, hunt.event .. name, update)
+        ScriptHost:AddWatchForCode(code .. "_" .. option, option, update)
+    end
+    ScriptHost:AddWatchForCode(code .. "_required", hunt.required, update)
+    update()
+end
+
 -- Debug
 --ScriptHost:AddWatchForCode("debug", "*", debug)
 --ScriptHost:AddOnLocationSectionChangedHandler("debug", debug)

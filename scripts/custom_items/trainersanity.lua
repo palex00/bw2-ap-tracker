@@ -5,8 +5,8 @@ function TrainersanityNumber:init()
     self:createItem("Trainersanity - Full", {self.code})
     self.baseImage = "images/settings/opt_trainersanity.png"
     self.stageCount = 516
-    self:setType("full")
-    self:setStage(516)
+    self:setType("none")
+    self:setStage(0)
     self:updateIcon()
 end
 

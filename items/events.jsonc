@@ -214,6 +214,18 @@
         "type": "toggle",
         "img": "images/events/event_catch_latios_latias.png",
         "codes": "event_catch_latios_latias"
+    },
+    {
+        "name": "Top Trainers",
+        "type": "toggle",
+        "img": "images/settings/opt_top_trainers.png",
+        "codes": "top_trainers_hunt"
+    },
+    {
+        "name": "Legendary Hunt",
+        "type": "toggle",
+        "img": "images/settings/opt_legendary_hunt.png",
+        "codes": "legendary_hunt"
     }
     // doesnt matter in logic yet
     //{

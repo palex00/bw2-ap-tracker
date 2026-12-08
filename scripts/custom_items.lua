@@ -4,6 +4,8 @@
 ScriptHost:LoadScript("scripts/custom_items/class.lua")
 ScriptHost:LoadScript("scripts/custom_items/custom_item.lua")
 ScriptHost:LoadScript("scripts/custom_items/trainersanity.lua")
+ScriptHost:LoadScript("scripts/custom_items/tmhm_hunt.lua")
 --ScriptHost:LoadScript("scripts/custom_items/inlogic.lua")
 
 TRAINERS = TrainersanityNumber()
+TMHM_HUNT = TmhmHunt()

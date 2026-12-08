@@ -1,1 +1,776 @@
-[]
+[
+    {
+        "name": "Version",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Version - Black 2",
+                "img": "images/settings/opt_version_black2.png",
+                "codes": "opt_version, opt_version_black2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Version - White 2",
+                "img": "images/settings/opt_version_white2.png",
+                "codes": "opt_version, opt_version_white2",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Goal: Champion",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Goal: Champion - OFF",
+                "img": "images/events/event_defeat_iris.png",
+                "img_mods": "@disabled",
+                "codes": "opt_goal_champion, opt_goal_champion_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Goal: Champion - ON",
+                "img": "images/events/event_defeat_iris.png",
+                "codes": "opt_goal_champion, opt_goal_champion_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Goal: Top Trainers",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Goal: Top Trainers - OFF",
+                "img": "images/settings/opt_top_trainers.png",
+                "img_mods": "@disabled",
+                "codes": "opt_goal_top_trainers, opt_goal_top_trainers_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Goal: Top Trainers - ON",
+                "img": "images/settings/opt_top_trainers.png",
+                "codes": "opt_goal_top_trainers, opt_goal_top_trainers_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Goal: Legendary Hunt",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Goal: Legendary Hunt - OFF",
+                "img": "images/settings/opt_legendary_hunt.png",
+                "img_mods": "@disabled",
+                "codes": "opt_goal_legendary_hunt, opt_goal_legendary_hunt_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Goal: Legendary Hunt - ON",
+                "img": "images/settings/opt_legendary_hunt.png",
+                "codes": "opt_goal_legendary_hunt, opt_goal_legendary_hunt_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainers Required",
+        "type": "consumable",
+        "img": "images/settings/opt_top_trainers.png",
+        "min_quantity": 1,
+        "max_quantity": 10,
+        "initial_quantity": 5,
+        "overlay_background": "#000000",
+        "codes": "opt_top_trainers_required"
+    },
+    {
+        "name": "Legendaries Required",
+        "type": "consumable",
+        "img": "images/settings/opt_legendary_hunt.png",
+        "min_quantity": 1,
+        "max_quantity": 15,
+        "initial_quantity": 3,
+        "overlay_background": "#000000",
+        "codes": "opt_legendary_hunt_required"
+    },
+    {
+        "name": "Top Trainer: Ghetsis",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: Ghetsis - not allowed",
+                "img": "images/events/event_defeat_ghetsis.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_ghetsis, opt_top_trainers_ghetsis_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: Ghetsis - allowed",
+                "img": "images/events/event_defeat_ghetsis.png",
+                "codes": "opt_top_trainers_ghetsis, opt_top_trainers_ghetsis_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: Cynthia",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: Cynthia - not allowed",
+                "img": "images/events/event_defeat_cynthia.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_cynthia, opt_top_trainers_cynthia_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: Cynthia - allowed",
+                "img": "images/events/event_defeat_cynthia.png",
+                "codes": "opt_top_trainers_cynthia, opt_top_trainers_cynthia_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: Hugh",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: Hugh - not allowed",
+                "img": "images/events/event_defeat_hugh.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_hugh, opt_top_trainers_hugh_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: Hugh - allowed",
+                "img": "images/events/event_defeat_hugh.png",
+                "codes": "opt_top_trainers_hugh, opt_top_trainers_hugh_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: Alder",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: Alder - not allowed",
+                "img": "images/events/event_defeat_alder.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_alder, opt_top_trainers_alder_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: Alder - allowed",
+                "img": "images/events/event_defeat_alder.png",
+                "codes": "opt_top_trainers_alder, opt_top_trainers_alder_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: GAME FREAK Morimoto",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: GAME FREAK Morimoto - not allowed",
+                "img": "images/events/event_defeat_gamefreak_morimoto.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_gamefreak_morimoto, opt_top_trainers_gamefreak_morimoto_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: GAME FREAK Morimoto - allowed",
+                "img": "images/events/event_defeat_gamefreak_morimoto.png",
+                "codes": "opt_top_trainers_gamefreak_morimoto, opt_top_trainers_gamefreak_morimoto_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: GAME FREAK Nishino",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: GAME FREAK Nishino - not allowed",
+                "img": "images/events/event_defeat_gamefreak_nishino.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_gamefreak_nishino, opt_top_trainers_gamefreak_nishino_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: GAME FREAK Nishino - allowed",
+                "img": "images/events/event_defeat_gamefreak_nishino.png",
+                "codes": "opt_top_trainers_gamefreak_nishino, opt_top_trainers_gamefreak_nishino_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: N",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: N - not allowed",
+                "img": "images/events/event_defeat_n.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_n, opt_top_trainers_n_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: N - allowed",
+                "img": "images/events/event_defeat_n.png",
+                "codes": "opt_top_trainers_n, opt_top_trainers_n_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: Colress",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: Colress - not allowed",
+                "img": "images/events/event_defeat_colress.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_colress, opt_top_trainers_colress_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: Colress - allowed",
+                "img": "images/events/event_defeat_colress.png",
+                "codes": "opt_top_trainers_colress, opt_top_trainers_colress_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: League Rematch",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: League Rematch - not allowed",
+                "img": "images/events/event_defeat_league_rematch.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_league_rematch, opt_top_trainers_league_rematch_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: League Rematch - allowed",
+                "img": "images/events/event_defeat_league_rematch.png",
+                "codes": "opt_top_trainers_league_rematch, opt_top_trainers_league_rematch_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Top Trainer: Benga",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Top Trainer: Benga - not allowed",
+                "img": "images/events/event_defeat_benga.png",
+                "img_mods": "@disabled",
+                "codes": "opt_top_trainers_benga, opt_top_trainers_benga_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Top Trainer: Benga - allowed",
+                "img": "images/events/event_defeat_benga.png",
+                "codes": "opt_top_trainers_benga, opt_top_trainers_benga_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Volcarona",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Volcarona - not allowed",
+                "img": "images/events/event_catch_volcarona.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_volcarona, opt_legendary_hunt_volcarona_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Volcarona - allowed",
+                "img": "images/events/event_catch_volcarona.png",
+                "codes": "opt_legendary_hunt_volcarona, opt_legendary_hunt_volcarona_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Haxorus",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Haxorus - not allowed",
+                "img": "images/events/event_catch_haxorus.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_haxorus, opt_legendary_hunt_haxorus_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Haxorus - allowed",
+                "img": "images/events/event_catch_haxorus.png",
+                "codes": "opt_legendary_hunt_haxorus, opt_legendary_hunt_haxorus_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Cobalion",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Cobalion - not allowed",
+                "img": "images/events/event_catch_cobalion.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_cobalion, opt_legendary_hunt_cobalion_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Cobalion - allowed",
+                "img": "images/events/event_catch_cobalion.png",
+                "codes": "opt_legendary_hunt_cobalion, opt_legendary_hunt_cobalion_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Virizion",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Virizion - not allowed",
+                "img": "images/events/event_catch_virizion.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_virizion, opt_legendary_hunt_virizion_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Virizion - allowed",
+                "img": "images/events/event_catch_virizion.png",
+                "codes": "opt_legendary_hunt_virizion, opt_legendary_hunt_virizion_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Terrakion",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Terrakion - not allowed",
+                "img": "images/events/event_catch_terrakion.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_terrakion, opt_legendary_hunt_terrakion_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Terrakion - allowed",
+                "img": "images/events/event_catch_terrakion.png",
+                "codes": "opt_legendary_hunt_terrakion, opt_legendary_hunt_terrakion_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Kyurem",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Kyurem - not allowed",
+                "img": "images/events/event_catch_kyurem.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_kyurem, opt_legendary_hunt_kyurem_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Kyurem - allowed",
+                "img": "images/events/event_catch_kyurem.png",
+                "codes": "opt_legendary_hunt_kyurem, opt_legendary_hunt_kyurem_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Zekrom/Reshiram",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Zekrom/Reshiram - not allowed",
+                "img": "images/events/event_catch_zekrom_reshiram.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_zekrom_reshiram, opt_legendary_hunt_zekrom_reshiram_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Zekrom/Reshiram - allowed",
+                "img": "images/events/event_catch_zekrom_reshiram.png",
+                "codes": "opt_legendary_hunt_zekrom_reshiram, opt_legendary_hunt_zekrom_reshiram_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Mesprit",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Mesprit - not allowed",
+                "img": "images/events/event_catch_mesprit.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_mesprit, opt_legendary_hunt_mesprit_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Mesprit - allowed",
+                "img": "images/events/event_catch_mesprit.png",
+                "codes": "opt_legendary_hunt_mesprit, opt_legendary_hunt_mesprit_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Azelf",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Azelf - not allowed",
+                "img": "images/events/event_catch_azelf.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_azelf, opt_legendary_hunt_azelf_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Azelf - allowed",
+                "img": "images/events/event_catch_azelf.png",
+                "codes": "opt_legendary_hunt_azelf, opt_legendary_hunt_azelf_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Uxie",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Uxie - not allowed",
+                "img": "images/events/event_catch_uxie.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_uxie, opt_legendary_hunt_uxie_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Uxie - allowed",
+                "img": "images/events/event_catch_uxie.png",
+                "codes": "opt_legendary_hunt_uxie, opt_legendary_hunt_uxie_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Heatran",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Heatran - not allowed",
+                "img": "images/events/event_catch_heatran.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_heatran, opt_legendary_hunt_heatran_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Heatran - allowed",
+                "img": "images/events/event_catch_heatran.png",
+                "codes": "opt_legendary_hunt_heatran, opt_legendary_hunt_heatran_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Cresselia",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Cresselia - not allowed",
+                "img": "images/events/event_catch_cresselia.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_cresselia, opt_legendary_hunt_cresselia_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Cresselia - allowed",
+                "img": "images/events/event_catch_cresselia.png",
+                "codes": "opt_legendary_hunt_cresselia, opt_legendary_hunt_cresselia_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Regirock",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Regirock - not allowed",
+                "img": "images/events/event_catch_regirock.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_regirock, opt_legendary_hunt_regirock_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Regirock - allowed",
+                "img": "images/events/event_catch_regirock.png",
+                "codes": "opt_legendary_hunt_regirock, opt_legendary_hunt_regirock_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Registeel/Regice",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Registeel/Regice - not allowed",
+                "img": "images/events/event_catch_registeel_regice.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_registeel_regice, opt_legendary_hunt_registeel_regice_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Registeel/Regice - allowed",
+                "img": "images/events/event_catch_registeel_regice.png",
+                "codes": "opt_legendary_hunt_registeel_regice, opt_legendary_hunt_registeel_regice_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Legendary: Latios/Latias",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Legendary: Latios/Latias - not allowed",
+                "img": "images/events/event_catch_latios_latias.png",
+                "img_mods": "@disabled",
+                "codes": "opt_legendary_hunt_latios_latias, opt_legendary_hunt_latios_latias_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Legendary: Latios/Latias - allowed",
+                "img": "images/events/event_catch_latios_latias.png",
+                "codes": "opt_legendary_hunt_latios_latias, opt_legendary_hunt_latios_latias_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Shuffle Badges",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Shuffle Badges - OFF",
+                "img": "images/items/basicbadge.png",
+                "img_mods": "@disabled",
+                "codes": "opt_shuffle_badges, opt_shuffle_badges_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Shuffle Badges - ON",
+                "img": "images/items/basicbadge.png",
+                "codes": "opt_shuffle_badges, opt_shuffle_badges_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Hidden Items",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Hidden Items - OFF",
+                "img": "images/locations/hidden.png",
+                "img_mods": "@disabled",
+                "codes": "opt_hidden_items, opt_hidden_items_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Hidden Items - ON",
+                "img": "images/locations/hidden.png",
+                "codes": "opt_hidden_items, opt_hidden_items_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Habitat List Checks",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Habitat List Checks - OFF",
+                "img": "images/settings/opt_habitat_list.png",
+                "img_mods": "@disabled",
+                "codes": "opt_habitat_list, opt_habitat_list_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Habitat List Checks - ON",
+                "img": "images/settings/opt_habitat_list.png",
+                "codes": "opt_habitat_list, opt_habitat_list_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Flash Logic",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Flash Logic - OFF",
+                "img": "images/items/tm70flash.png",
+                "img_mods": "@disabled",
+                "codes": "opt_flash_logic, opt_flash_logic_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Flash Logic - ON",
+                "img": "images/items/tm70flash.png",
+                "codes": "opt_flash_logic, opt_flash_logic_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Dowsing Machine Logic",
+        "type": "progressive",
+        "initial_stage_idx": 1,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Dowsing Machine Logic - Hidden Items need the Dowsing Machine",
+                "img": "images/items/dowsingmachine.png",
+                "codes": "opt_dowsing, opt_dowsing_hard",
+                "inherit_codes": false
+            },
+            {
+                "name": "Dowsing Machine Logic - Hidden Items without the Dowsing Machine are a sequence break",
+                "img": "images/items/dowsingmachine.png",
+                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "codes": "opt_dowsing, opt_dowsing_logical",
+                "inherit_codes": false
+            },
+            {
+                "name": "Dowsing Machine Logic - Hidden Items don't need the Dowsing Machine",
+                "img": "images/items/dowsingmachine.png",
+                "img_mods": "@disabled",
+                "codes": "opt_dowsing, opt_dowsing_off",
+                "inherit_codes": false
+            }
+        ]
+    }
+]

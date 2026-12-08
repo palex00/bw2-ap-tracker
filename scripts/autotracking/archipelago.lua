@@ -80,24 +80,52 @@ function onClear(slot_data)
 
     -------------------------------------------------
 
-    for k, v in pairs(slot_data) do
-        if SLOT_CODES[k] then
-            local stage = (SLOT_CODES[k].mapping and SLOT_CODES[k].mapping[v] or v)
-            Tracker:FindObjectForCode(SLOT_CODES[k].code).CurrentStage = stage
-        elseif LIST_CODES[k] then
-            for _, code in pairs(LIST_CODES[k].values) do
-                Tracker:FindObjectForCode(code).CurrentStage = 0
-            end
-        
-            for _, name in ipairs(v or {}) do
-                local code = LIST_CODES[k].values[name]
-                if code then
-                    Tracker:FindObjectForCode(code).CurrentStage = 1
+    local options = slot_data["options"] or {}
+    for _, source in ipairs({slot_data, options}) do
+        for k, v in pairs(source) do
+            if SLOT_CODES[k] then
+                local stage = (SLOT_CODES[k].mapping and SLOT_CODES[k].mapping[v] or v)
+                Tracker:FindObjectForCode(SLOT_CODES[k].code).CurrentStage = stage
+            elseif COUNT_CODES[k] then
+                Tracker:FindObjectForCode(COUNT_CODES[k]).AcquiredCount = v
+            elseif LIST_CODES[k] then
+                for _, code in pairs(LIST_CODES[k].values) do
+                    Tracker:FindObjectForCode(code).CurrentStage = 0
+                end
+
+                for _, name in ipairs(v or {}) do
+                    local code = LIST_CODES[k].values[name]
+                    if code then
+                        Tracker:FindObjectForCode(code).CurrentStage = 1
+                    end
                 end
             end
         end
     end
-    
+
+    local goals = options["goal"] or slot_data["goal"] or {}
+    local tmhm_goal = false
+    for _, goal in ipairs(goals) do
+        if goal == "tmhm_hunt" then
+            tmhm_goal = true
+        end
+    end
+    TMHM_HUNT:setActive(tmhm_goal)
+    TMHM_HUNT:setStage(options["tmhm_hunt"] or slot_data["tmhm_hunt"] or 60)
+
+    local trainersanity = slot_data["trainersanity"] or options["trainersanity"] or 0
+    if trainersanity == 0 then
+        TRAINERS:setType("none")
+    elseif trainersanity >= TRAINERS.stageCount then
+        TRAINERS:setType("full")
+    else
+        TRAINERS:setType("partial")
+        TRAINERS:setStage(trainersanity)
+        for _, id in ipairs(slot_data["trainer_checks"] or {}) do
+            Tracker:FindObjectForCode("opt_trainer_" .. id).Active = true
+        end
+    end
+
     -- resetting datastorage events that aren't reset at other places
     updateEvents(0, 0)
     updateEvents(1, 0)

@@ -16,6 +16,29 @@ end
 --    end
 --end
 
+HUNT_COUNTERS = {
+    top_trainers_hunt = {list = "top_trainers_allowed", event = "event_defeat_", required = "opt_top_trainers_required"},
+    legendary_hunt = {list = "legendary_hunt_allowed", event = "event_catch_", required = "opt_legendary_hunt_required"},
+}
+
+function updateHuntCounter(code)
+    local hunt = HUNT_COUNTERS[code]
+    local needed = Tracker:FindObjectForCode(hunt.required).AcquiredCount
+    local count = 0
+    for name, option in pairs(LIST_CODES[hunt.list].values) do
+        if has(hunt.event .. name) and has(option .. "_on") then
+            count = count + 1
+        end
+    end
+    count = math.min(count, needed)
+
+    local obj = Tracker:FindObjectForCode(code)
+    obj.IgnoreUserInput = true
+    obj:SetOverlayBackground("#000000")
+    obj:SetOverlay(count .. "/" .. needed)
+    obj.Active = count == needed
+end
+
 function syncHostedFromBase(code)
     Tracker:FindObjectForCode(code.."_hosted").Active = Tracker:FindObjectForCode(code).Active
 end
