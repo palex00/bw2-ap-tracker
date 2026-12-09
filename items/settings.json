@@ -665,14 +665,14 @@
         "stages": [
             {
                 "name": "Badges - Vanilla",
-                "img": "images/items/basicbadge.png",
+                "img": "images/items/badges/basicbadge.png",
                 "img_mods": "@disabled",
                 "codes": "opt_shuffle_badges, opt_shuffle_badges_off",
                 "inherit_codes": false
             },
             {
                 "name": "Badges - Randomized",
-                "img": "images/items/basicbadge.png",
+                "img": "images/items/badges/basicbadge.png",
                 "codes": "opt_shuffle_badges, opt_shuffle_badges_on",
                 "inherit_codes": false
             }
@@ -731,14 +731,14 @@
         "stages": [
             {
                 "name": "Dark navigation is logical",
-                "img": "images/items/tm70flash.png",
+                "img": "images/items/hms/tm70flash.png",
                 "img_mods": "@disabled",
                 "codes": "opt_flash_logic, opt_flash_logic_off",
                 "inherit_codes": false
             },
             {
                 "name": "Flash logically required",
-                "img": "images/items/tm70flash.png",
+                "img": "images/items/hms/tm70flash.png",
                 "codes": "opt_flash_logic, opt_flash_logic_on",
                 "inherit_codes": false
             }

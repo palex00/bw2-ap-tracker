@@ -2,7 +2,7 @@
     {
         "name": "Basic Badge",
         "type": "toggle",
-        "img": "images/items/basicbadge.png",
+        "img": "images/items/badges/basicbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "basicbadge_hosted"
@@ -10,7 +10,7 @@
     {
         "name": "Toxic Badge",
         "type": "toggle",
-        "img": "images/items/toxicbadge.png",
+        "img": "images/items/badges/toxicbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "toxicbadge_hosted"
@@ -18,7 +18,7 @@
     {
         "name": "Insect Badge",
         "type": "toggle",
-        "img": "images/items/insectbadge.png",
+        "img": "images/items/badges/insectbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "insectbadge_hosted"
@@ -26,7 +26,7 @@
     {
         "name": "Bolt Badge",
         "type": "toggle",
-        "img": "images/items/boltbadge.png",
+        "img": "images/items/badges/boltbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "boltbadge_hosted"
@@ -34,7 +34,7 @@
     {
         "name": "Quake Badge",
         "type": "toggle",
-        "img": "images/items/quakebadge.png",
+        "img": "images/items/badges/quakebadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "quakebadge_hosted"
@@ -42,7 +42,7 @@
     {
         "name": "Jet Badge",
         "type": "toggle",
-        "img": "images/items/jetbadge.png",
+        "img": "images/items/badges/jetbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "jetbadge_hosted"
@@ -50,7 +50,7 @@
     {
         "name": "Legend Badge",
         "type": "toggle",
-        "img": "images/items/legendbadge.png",
+        "img": "images/items/badges/legendbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "legendbadge_hosted"
@@ -58,7 +58,7 @@
     {
         "name": "Wave Badge",
         "type": "toggle",
-        "img": "images/items/wavebadge.png",
+        "img": "images/items/badges/wavebadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "wavebadge_hosted"
