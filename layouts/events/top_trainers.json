@@ -1,0 +1,56 @@
+{
+    "event_top_trainers_grid": {
+        "type": "itemgrid",
+        "item_margin": "2,2",
+        "item_size": "32,32",
+        "rows": [
+            [
+                "event_defeat_ghetsis_hunt",
+                "event_defeat_alder_hunt"
+            ],
+            [
+                "event_defeat_gamefreak_morimoto_hunt",
+                "event_defeat_gamefreak_nishino_hunt"
+            ],
+            [
+                "event_defeat_cynthia_hunt",
+                "event_defeat_hugh_hunt"
+            ],
+            [
+                "event_defeat_colress_hunt",
+                "event_defeat_n_hunt"
+            ],
+            [
+                "event_defeat_league_rematch_hunt",
+                "event_defeat_benga_hunt"
+            ],
+            [
+                "top_trainers_hunt"
+            ]
+        ]
+    },
+    "v_event_top_trainers_grid": {
+        "type": "itemgrid",
+        "margin": "5,0,5,0",
+        "item_margin": "2,2",
+        "item_size": "32,32",
+        "h_alignment": "center",
+        "rows": [
+            [
+                "event_defeat_ghetsis_hunt",
+                "event_defeat_alder_hunt",
+                "event_defeat_gamefreak_morimoto_hunt",
+                "event_defeat_gamefreak_nishino_hunt",
+                "event_defeat_cynthia_hunt"
+            ],
+            [
+                "event_defeat_hugh_hunt",
+                "event_defeat_colress_hunt",
+                "event_defeat_n_hunt",
+                "event_defeat_league_rematch_hunt",
+                "event_defeat_benga_hunt",
+                "top_trainers_hunt"
+            ]
+        ]
+    }
+}

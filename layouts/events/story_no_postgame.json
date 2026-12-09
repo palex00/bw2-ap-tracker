@@ -1,0 +1,42 @@
+{
+    "event_story_grid": {
+        "type": "itemgrid",
+        "item_margin": "2,2",
+        "item_size": "32,32",
+        "rows": [
+            [
+                "event_castelia_clowns_found",
+                "event_find_musical_theatre_pansage",
+                "event_anville_girl_talk"
+            ],
+            [
+                "event_mistralton_youngster_runway",
+                "event_village_bridge_room_noise",
+                "event_tmhm_hunt"
+            ],
+            [
+                "event_defeat_iris"
+            ]
+        ]
+    },
+    "v_event_story_grid": {
+        "type": "itemgrid",
+        "margin": "41,5,41,0",
+        "item_margin": "2,2",
+        "item_size": "32,32",
+        "h_alignment": "center",
+        "rows": [
+            [
+                "event_castelia_clowns_found",
+                "event_find_musical_theatre_pansage",
+                "event_anville_girl_talk"
+            ],
+            [
+                "event_mistralton_youngster_runway",
+                "event_village_bridge_room_noise",
+                "event_tmhm_hunt",
+                "event_defeat_iris"
+            ]
+        ]
+    }
+}

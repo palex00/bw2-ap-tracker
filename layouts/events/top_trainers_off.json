@@ -1,0 +1,10 @@
+{
+    "event_top_trainers_grid": {
+        "type": "array",
+        "content": []
+    },
+    "v_event_top_trainers_grid": {
+        "type": "array",
+        "content": []
+    }
+}

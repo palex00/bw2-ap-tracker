@@ -10,9 +10,25 @@ end
 
 function toggle_postgame()
     if has("opt_postgame_on") then
-        Tracker:AddLayouts("layouts/events.json")
+        Tracker:AddLayouts("layouts/events/story.json")
     else
-        Tracker:AddLayouts("layouts/events_no_postgame.json")
+        Tracker:AddLayouts("layouts/events/story_no_postgame.json")
+    end
+end
+
+function toggle_top_trainers_goal()
+    if has("opt_goal_top_trainers_on") then
+        Tracker:AddLayouts("layouts/events/top_trainers.json")
+    else
+        Tracker:AddLayouts("layouts/events/top_trainers_off.json")
+    end
+end
+
+function toggle_legendary_hunt_goal()
+    if has("opt_goal_legendary_hunt_on") then
+        Tracker:AddLayouts("layouts/events/legendary_hunt.json")
+    else
+        Tracker:AddLayouts("layouts/events/legendary_hunt_off.json")
     end
 end
 

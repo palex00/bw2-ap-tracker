@@ -1,0 +1,68 @@
+{
+    "event_legendary_hunt_grid": {
+        "type": "itemgrid",
+        "item_margin": "2,2",
+        "item_size": "32,32",
+        "rows": [
+            [
+                "event_catch_volcarona_hunt",
+                "event_catch_heatran_hunt",
+                "event_catch_cobalion_hunt"
+            ],
+            [
+                "event_catch_virizion_hunt",
+                "event_catch_terrakion_hunt",
+                "event_catch_mesprit_hunt"
+            ],
+            [
+                "event_catch_azelf_hunt",
+                "event_catch_haxorus_hunt",
+                "event_catch_uxie_hunt"
+            ],
+            [
+                "event_catch_latios_latias_hunt",
+                "event_catch_regirock_hunt",
+                "event_catch_registeel_regice_hunt"
+            ],
+            [
+                "event_catch_cresselia_hunt",
+                "event_catch_zekrom_reshiram_hunt",
+                "event_catch_kyurem_hunt"
+            ],
+            [
+                "legendary_hunt"
+            ]
+        ]
+    },
+    "v_event_legendary_hunt_grid": {
+        "type": "itemgrid",
+        "margin": "5,0,5,0",
+        "item_margin": "2,2",
+        "item_size": "32,32",
+        "h_alignment": "center",
+        "rows": [
+            [
+                "event_catch_volcarona_hunt",
+                "event_catch_heatran_hunt",
+                "event_catch_cobalion_hunt",
+                "event_catch_virizion_hunt",
+                "event_catch_terrakion_hunt",
+                "event_catch_mesprit_hunt"
+            ],
+            [
+                "event_catch_azelf_hunt",
+                "event_catch_haxorus_hunt",
+                "event_catch_uxie_hunt",
+                "event_catch_latios_latias_hunt",
+                "event_catch_regirock_hunt",
+                "event_catch_registeel_regice_hunt"
+            ],
+            [
+                "event_catch_cresselia_hunt",
+                "event_catch_zekrom_reshiram_hunt",
+                "event_catch_kyurem_hunt",
+                "legendary_hunt"
+            ]
+        ]
+    }
+}

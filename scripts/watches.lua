@@ -9,6 +9,8 @@ Archipelago:AddBouncedHandler("map handler", onMap)
 -- Layout Watches
 ScriptHost:AddWatchForCode("splitmap", "splitmap", toggle_splitmap)
 ScriptHost:AddWatchForCode("opt_postgame", "opt_postgame", toggle_postgame)
+ScriptHost:AddWatchForCode("opt_goal_top_trainers", "opt_goal_top_trainers", toggle_top_trainers_goal)
+ScriptHost:AddWatchForCode("opt_goal_legendary_hunt", "opt_goal_legendary_hunt", toggle_legendary_hunt_goal)
 
 -- Pokemon Related
 --ScriptHost:AddWatchForCode("encounter_tracking", "encounter_tracking", updatePokemon)
@@ -56,6 +58,15 @@ for code, hunt in pairs(HUNT_COUNTERS) do
     end
     ScriptHost:AddWatchForCode(code .. "_required", hunt.required, update)
     update()
+end
+
+-- Hunt Event Icons
+for event, item in pairs(HUNT_EVENTS) do
+    local function update()
+        item:updateIcon()
+    end
+    ScriptHost:AddWatchForCode(item.code, event, update)
+    ScriptHost:AddWatchForCode(item.code .. "_option", item.option, update)
 end
 
 -- Debug
