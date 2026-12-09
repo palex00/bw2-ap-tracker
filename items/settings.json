@@ -107,21 +107,21 @@
         "codes": "opt_legendary_hunt_required"
     },
     {
-        "name": "Top Trainer: Ghetsis",
+        "name": "Ghetsis",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: Ghetsis - not allowed",
+                "name": "Ghetsis not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_ghetsis.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_ghetsis, opt_top_trainers_ghetsis_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: Ghetsis - allowed",
+                "name": "Ghetsis is a possible Top Trainer",
                 "img": "images/events/event_defeat_ghetsis.png",
                 "codes": "opt_top_trainers_ghetsis, opt_top_trainers_ghetsis_on",
                 "inherit_codes": false
@@ -129,21 +129,21 @@
         ]
     },
     {
-        "name": "Top Trainer: Cynthia",
+        "name": "Cynthia",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: Cynthia - not allowed",
+                "name": "Cynthia not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_cynthia.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_cynthia, opt_top_trainers_cynthia_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: Cynthia - allowed",
+                "name": "Cynthia is a possible Top Trainer",
                 "img": "images/events/event_defeat_cynthia.png",
                 "codes": "opt_top_trainers_cynthia, opt_top_trainers_cynthia_on",
                 "inherit_codes": false
@@ -151,21 +151,21 @@
         ]
     },
     {
-        "name": "Top Trainer: Hugh",
+        "name": "Hugh",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: Hugh - not allowed",
+                "name": "Hugh not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_hugh.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_hugh, opt_top_trainers_hugh_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: Hugh - allowed",
+                "name": "Hugh is a possible Top Trainer",
                 "img": "images/events/event_defeat_hugh.png",
                 "codes": "opt_top_trainers_hugh, opt_top_trainers_hugh_on",
                 "inherit_codes": false
@@ -173,21 +173,21 @@
         ]
     },
     {
-        "name": "Top Trainer: Alder",
+        "name": "Alder",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: Alder - not allowed",
+                "name": "Alder not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_alder.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_alder, opt_top_trainers_alder_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: Alder - allowed",
+                "name": "Alder is a possible Top Trainer",
                 "img": "images/events/event_defeat_alder.png",
                 "codes": "opt_top_trainers_alder, opt_top_trainers_alder_on",
                 "inherit_codes": false
@@ -195,21 +195,21 @@
         ]
     },
     {
-        "name": "Top Trainer: GAME FREAK Morimoto",
+        "name": "GAME FREAK Morimoto",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: GAME FREAK Morimoto - not allowed",
+                "name": "GAME FREAK Morimoto not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_gamefreak_morimoto.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_gamefreak_morimoto, opt_top_trainers_gamefreak_morimoto_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: GAME FREAK Morimoto - allowed",
+                "name": "GAME FREAK Morimoto is a possible Top Trainer",
                 "img": "images/events/event_defeat_gamefreak_morimoto.png",
                 "codes": "opt_top_trainers_gamefreak_morimoto, opt_top_trainers_gamefreak_morimoto_on",
                 "inherit_codes": false
@@ -217,21 +217,21 @@
         ]
     },
     {
-        "name": "Top Trainer: GAME FREAK Nishino",
+        "name": "GAME FREAK Nishino",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: GAME FREAK Nishino - not allowed",
+                "name": "GAME FREAK Nishino not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_gamefreak_nishino.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_gamefreak_nishino, opt_top_trainers_gamefreak_nishino_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: GAME FREAK Nishino - allowed",
+                "name": "GAME FREAK Nishino is a possible Top Trainer",
                 "img": "images/events/event_defeat_gamefreak_nishino.png",
                 "codes": "opt_top_trainers_gamefreak_nishino, opt_top_trainers_gamefreak_nishino_on",
                 "inherit_codes": false
@@ -239,21 +239,21 @@
         ]
     },
     {
-        "name": "Top Trainer: N",
+        "name": "N",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: N - not allowed",
+                "name": "N not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_n.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_n, opt_top_trainers_n_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: N - allowed",
+                "name": "N is a possible Top Trainer",
                 "img": "images/events/event_defeat_n.png",
                 "codes": "opt_top_trainers_n, opt_top_trainers_n_on",
                 "inherit_codes": false
@@ -261,21 +261,21 @@
         ]
     },
     {
-        "name": "Top Trainer: Colress",
+        "name": "Colress",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: Colress - not allowed",
+                "name": "Colress not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_colress.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_colress, opt_top_trainers_colress_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: Colress - allowed",
+                "name": "Colress is a possible Top Trainer",
                 "img": "images/events/event_defeat_colress.png",
                 "codes": "opt_top_trainers_colress, opt_top_trainers_colress_on",
                 "inherit_codes": false
@@ -283,21 +283,21 @@
         ]
     },
     {
-        "name": "Top Trainer: League Rematch",
+        "name": "League Rematch",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: League Rematch - not allowed",
+                "name": "League Rematch not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_league_rematch.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_league_rematch, opt_top_trainers_league_rematch_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: League Rematch - allowed",
+                "name": "League Rematch is a possible Top Trainer",
                 "img": "images/events/event_defeat_league_rematch.png",
                 "codes": "opt_top_trainers_league_rematch, opt_top_trainers_league_rematch_on",
                 "inherit_codes": false
@@ -305,21 +305,21 @@
         ]
     },
     {
-        "name": "Top Trainer: Benga",
+        "name": "Benga",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Top Trainer: Benga - not allowed",
+                "name": "Benga not included in Top Trainer Goal",
                 "img": "images/events/event_defeat_benga.png",
                 "img_mods": "@disabled",
                 "codes": "opt_top_trainers_benga, opt_top_trainers_benga_off",
                 "inherit_codes": false
             },
             {
-                "name": "Top Trainer: Benga - allowed",
+                "name": "Benga is a possible Top Trainer",
                 "img": "images/events/event_defeat_benga.png",
                 "codes": "opt_top_trainers_benga, opt_top_trainers_benga_on",
                 "inherit_codes": false
@@ -327,21 +327,21 @@
         ]
     },
     {
-        "name": "Legendary: Volcarona",
+        "name": "Volcarona",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Volcarona - not allowed",
+                "name": "Volcarona is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_volcarona.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_volcarona, opt_legendary_hunt_volcarona_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Volcarona - allowed",
+                "name": "Volcarona is part of the Legendary Hunt",
                 "img": "images/events/event_catch_volcarona.png",
                 "codes": "opt_legendary_hunt_volcarona, opt_legendary_hunt_volcarona_on",
                 "inherit_codes": false
@@ -349,21 +349,21 @@
         ]
     },
     {
-        "name": "Legendary: Haxorus",
+        "name": "Haxorus",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Haxorus - not allowed",
+                "name": "Haxorus is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_haxorus.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_haxorus, opt_legendary_hunt_haxorus_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Haxorus - allowed",
+                "name": "Haxorus is part of the Legendary Hunt",
                 "img": "images/events/event_catch_haxorus.png",
                 "codes": "opt_legendary_hunt_haxorus, opt_legendary_hunt_haxorus_on",
                 "inherit_codes": false
@@ -371,21 +371,21 @@
         ]
     },
     {
-        "name": "Legendary: Cobalion",
+        "name": "Cobalion",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Cobalion - not allowed",
+                "name": "Cobalion is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_cobalion.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_cobalion, opt_legendary_hunt_cobalion_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Cobalion - allowed",
+                "name": "Cobalion is part of the Legendary Hunt",
                 "img": "images/events/event_catch_cobalion.png",
                 "codes": "opt_legendary_hunt_cobalion, opt_legendary_hunt_cobalion_on",
                 "inherit_codes": false
@@ -393,21 +393,21 @@
         ]
     },
     {
-        "name": "Legendary: Virizion",
+        "name": "Virizion",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Virizion - not allowed",
+                "name": "Virizion is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_virizion.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_virizion, opt_legendary_hunt_virizion_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Virizion - allowed",
+                "name": "Virizion is part of the Legendary Hunt",
                 "img": "images/events/event_catch_virizion.png",
                 "codes": "opt_legendary_hunt_virizion, opt_legendary_hunt_virizion_on",
                 "inherit_codes": false
@@ -415,21 +415,21 @@
         ]
     },
     {
-        "name": "Legendary: Terrakion",
+        "name": "Terrakion",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Terrakion - not allowed",
+                "name": "Terrakion is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_terrakion.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_terrakion, opt_legendary_hunt_terrakion_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Terrakion - allowed",
+                "name": "Terrakion is part of the Legendary Hunt",
                 "img": "images/events/event_catch_terrakion.png",
                 "codes": "opt_legendary_hunt_terrakion, opt_legendary_hunt_terrakion_on",
                 "inherit_codes": false
@@ -437,21 +437,21 @@
         ]
     },
     {
-        "name": "Legendary: Kyurem",
+        "name": "Kyurem",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Kyurem - not allowed",
+                "name": "Kyurem is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_kyurem.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_kyurem, opt_legendary_hunt_kyurem_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Kyurem - allowed",
+                "name": "Kyurem is part of the Legendary Hunt",
                 "img": "images/events/event_catch_kyurem.png",
                 "codes": "opt_legendary_hunt_kyurem, opt_legendary_hunt_kyurem_on",
                 "inherit_codes": false
@@ -459,21 +459,21 @@
         ]
     },
     {
-        "name": "Legendary: Zekrom/Reshiram",
+        "name": "Zekrom/Reshiram",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Zekrom/Reshiram - not allowed",
+                "name": "Zekrom/Reshiram is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_zekrom_reshiram.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_zekrom_reshiram, opt_legendary_hunt_zekrom_reshiram_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Zekrom/Reshiram - allowed",
+                "name": "Zekrom/Reshiram is part of the Legendary Hunt",
                 "img": "images/events/event_catch_zekrom_reshiram.png",
                 "codes": "opt_legendary_hunt_zekrom_reshiram, opt_legendary_hunt_zekrom_reshiram_on",
                 "inherit_codes": false
@@ -481,21 +481,21 @@
         ]
     },
     {
-        "name": "Legendary: Mesprit",
+        "name": "Mesprit",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Mesprit - not allowed",
+                "name": "Mesprit is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_mesprit.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_mesprit, opt_legendary_hunt_mesprit_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Mesprit - allowed",
+                "name": "Mesprit is part of the Legendary Hunt",
                 "img": "images/events/event_catch_mesprit.png",
                 "codes": "opt_legendary_hunt_mesprit, opt_legendary_hunt_mesprit_on",
                 "inherit_codes": false
@@ -503,21 +503,21 @@
         ]
     },
     {
-        "name": "Legendary: Azelf",
+        "name": "Azelf",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Azelf - not allowed",
+                "name": "Azelf is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_azelf.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_azelf, opt_legendary_hunt_azelf_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Azelf - allowed",
+                "name": "Azelf is part of the Legendary Hunt",
                 "img": "images/events/event_catch_azelf.png",
                 "codes": "opt_legendary_hunt_azelf, opt_legendary_hunt_azelf_on",
                 "inherit_codes": false
@@ -525,21 +525,21 @@
         ]
     },
     {
-        "name": "Legendary: Uxie",
+        "name": "Uxie",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Uxie - not allowed",
+                "name": "Uxie is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_uxie.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_uxie, opt_legendary_hunt_uxie_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Uxie - allowed",
+                "name": "Uxie is part of the Legendary Hunt",
                 "img": "images/events/event_catch_uxie.png",
                 "codes": "opt_legendary_hunt_uxie, opt_legendary_hunt_uxie_on",
                 "inherit_codes": false
@@ -547,21 +547,21 @@
         ]
     },
     {
-        "name": "Legendary: Heatran",
+        "name": "Heatran",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Heatran - not allowed",
+                "name": "Heatran is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_heatran.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_heatran, opt_legendary_hunt_heatran_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Heatran - allowed",
+                "name": "Heatran is part of the Legendary Hunt",
                 "img": "images/events/event_catch_heatran.png",
                 "codes": "opt_legendary_hunt_heatran, opt_legendary_hunt_heatran_on",
                 "inherit_codes": false
@@ -569,21 +569,21 @@
         ]
     },
     {
-        "name": "Legendary: Cresselia",
+        "name": "Cresselia",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Cresselia - not allowed",
+                "name": "Cresselia is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_cresselia.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_cresselia, opt_legendary_hunt_cresselia_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Cresselia - allowed",
+                "name": "Cresselia is part of the Legendary Hunt",
                 "img": "images/events/event_catch_cresselia.png",
                 "codes": "opt_legendary_hunt_cresselia, opt_legendary_hunt_cresselia_on",
                 "inherit_codes": false
@@ -591,21 +591,21 @@
         ]
     },
     {
-        "name": "Legendary: Regirock",
+        "name": "Regirock",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Regirock - not allowed",
+                "name": "Regirock is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_regirock.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_regirock, opt_legendary_hunt_regirock_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Regirock - allowed",
+                "name": "Regirock is part of the Legendary Hunt",
                 "img": "images/events/event_catch_regirock.png",
                 "codes": "opt_legendary_hunt_regirock, opt_legendary_hunt_regirock_on",
                 "inherit_codes": false
@@ -613,21 +613,21 @@
         ]
     },
     {
-        "name": "Legendary: Registeel/Regice",
+        "name": "Registeel/Regice",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Registeel/Regice - not allowed",
+                "name": "Registeel/Regice is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_registeel_regice.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_registeel_regice, opt_legendary_hunt_registeel_regice_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Registeel/Regice - allowed",
+                "name": "Registeel/Regice is part of the Legendary Hunt",
                 "img": "images/events/event_catch_registeel_regice.png",
                 "codes": "opt_legendary_hunt_registeel_regice, opt_legendary_hunt_registeel_regice_on",
                 "inherit_codes": false
@@ -635,21 +635,21 @@
         ]
     },
     {
-        "name": "Legendary: Latios/Latias",
+        "name": "Latios/Latias",
         "type": "progressive",
         "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Legendary: Latios/Latias - not allowed",
+                "name": "Latios/Latias is not part of the Legendary Hunt",
                 "img": "images/events/event_catch_latios_latias.png",
                 "img_mods": "@disabled",
                 "codes": "opt_legendary_hunt_latios_latias, opt_legendary_hunt_latios_latias_off",
                 "inherit_codes": false
             },
             {
-                "name": "Legendary: Latios/Latias - allowed",
+                "name": "Latios/Latias is part of the Legendary Hunt",
                 "img": "images/events/event_catch_latios_latias.png",
                 "codes": "opt_legendary_hunt_latios_latias, opt_legendary_hunt_latios_latias_on",
                 "inherit_codes": false
@@ -664,14 +664,14 @@
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Shuffle Badges - OFF",
+                "name": "Badges - Vanilla",
                 "img": "images/items/basicbadge.png",
                 "img_mods": "@disabled",
                 "codes": "opt_shuffle_badges, opt_shuffle_badges_off",
                 "inherit_codes": false
             },
             {
-                "name": "Shuffle Badges - ON",
+                "name": "Badges - Randomized",
                 "img": "images/items/basicbadge.png",
                 "codes": "opt_shuffle_badges, opt_shuffle_badges_on",
                 "inherit_codes": false
@@ -686,14 +686,14 @@
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Hidden Items - OFF",
+                "name": "Hidden Items - Vanilla",
                 "img": "images/locations/hidden.png",
                 "img_mods": "@disabled",
                 "codes": "opt_hidden_items, opt_hidden_items_off",
                 "inherit_codes": false
             },
             {
-                "name": "Hidden Items - ON",
+                "name": "Hidden Items - Randomized",
                 "img": "images/locations/hidden.png",
                 "codes": "opt_hidden_items, opt_hidden_items_on",
                 "inherit_codes": false
@@ -730,14 +730,14 @@
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Flash Logic - OFF",
+                "name": "Dark navigation is logical",
                 "img": "images/items/tm70flash.png",
                 "img_mods": "@disabled",
                 "codes": "opt_flash_logic, opt_flash_logic_off",
                 "inherit_codes": false
             },
             {
-                "name": "Flash Logic - ON",
+                "name": "Flash logically required",
                 "img": "images/items/tm70flash.png",
                 "codes": "opt_flash_logic, opt_flash_logic_on",
                 "inherit_codes": false
@@ -752,20 +752,20 @@
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Dowsing Machine Logic - Hidden Items need the Dowsing Machine",
+                "name": "Dowsing Machine Logic - Required",
                 "img": "images/items/dowsingmachine.png",
                 "codes": "opt_dowsing, opt_dowsing_hard",
                 "inherit_codes": false
             },
             {
-                "name": "Dowsing Machine Logic - Hidden Items without the Dowsing Machine are a sequence break",
+                "name": "Dowsing Machine Logic - Logical",
                 "img": "images/items/dowsingmachine.png",
                 "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
                 "codes": "opt_dowsing, opt_dowsing_logical",
                 "inherit_codes": false
             },
             {
-                "name": "Dowsing Machine Logic - Hidden Items don't need the Dowsing Machine",
+                "name": "Dowsing Machine Logic - Without",
                 "img": "images/items/dowsingmachine.png",
                 "img_mods": "@disabled",
                 "codes": "opt_dowsing, opt_dowsing_off",
