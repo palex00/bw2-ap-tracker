@@ -725,7 +725,7 @@
     {
         "name": "Post-Game Locations",
         "type": "progressive",
-        "initial_stage_idx": 0,
+        "initial_stage_idx": 1,
         "loop": true,
         "allow_disabled": false,
         "stages": [

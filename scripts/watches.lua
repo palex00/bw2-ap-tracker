@@ -8,6 +8,7 @@ Archipelago:AddBouncedHandler("map handler", onMap)
 
 -- Layout Watches
 ScriptHost:AddWatchForCode("splitmap", "splitmap", toggle_splitmap)
+ScriptHost:AddWatchForCode("opt_postgame", "opt_postgame", toggle_postgame)
 
 -- Pokemon Related
 --ScriptHost:AddWatchForCode("encounter_tracking", "encounter_tracking", updatePokemon)

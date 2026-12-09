@@ -8,6 +8,14 @@ function toggle_splitmap()
     end
 end
 
+function toggle_postgame()
+    if has("opt_postgame_on") then
+        Tracker:AddLayouts("layouts/events.json")
+    else
+        Tracker:AddLayouts("layouts/events_no_postgame.json")
+    end
+end
+
 --function toggle_inlogic()
 --    if inlogic_split() then
 --        Tracker:AddLayouts("layouts/inlogic/inlogic_split.json")

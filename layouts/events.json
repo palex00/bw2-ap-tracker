@@ -10,22 +10,22 @@
                 "item_size": "32,32",
                 "rows": [
                     [
-                        "event_defeat_iris",
-                        "event_tmhm_hunt",
-                        "event_meet_route_8_fisherman"
+                        "event_castelia_clowns_found",
+                        "event_find_musical_theatre_pansage",
+                        "event_anville_girl_talk"
                     ],
                     [
                         "event_mistralton_youngster_runway",
                         "event_village_bridge_room_noise",
-                        "event_anville_girl_talk"
+                        "event_tmhm_hunt"
                     ],
                     [
-                        "event_find_musical_theatre_pansage",
-                        "event_castelia_clowns_found",
-                        "event_humilau_celestial_quest_started"
+                        "event_defeat_iris",
+                        "event_humilau_celestial_quest_started",
+                        "event_celestial_tower_bell_rung"
                     ],
                     [
-                        "event_celestial_tower_bell_rung",
+                        "event_meet_route_8_fisherman",
                         "event_skyarrow_bridge_quest_cleared"
                     ]
                 ]
@@ -37,10 +37,6 @@
                 "rows": [
                     [
                         "event_defeat_ghetsis",
-                        "event_defeat_cynthia"
-                    ],
-                    [
-                        "event_defeat_hugh",
                         "event_defeat_alder"
                     ],
                     [
@@ -48,8 +44,12 @@
                         "event_defeat_gamefreak_nishino"
                     ],
                     [
-                        "event_defeat_n",
-                        "event_defeat_colress"
+                        "event_defeat_cynthia",
+                        "event_defeat_hugh"
+                    ],
+                    [
+                        "event_defeat_colress",
+                        "event_defeat_n"
                     ],
                     [
                         "event_defeat_league_rematch",
@@ -66,29 +66,29 @@
                 "item_size": "32,32",
                 "rows": [
                     [
-                        "event_catch_regirock",
-                        "event_catch_registeel_regice",
-                        "event_catch_latios_latias"
+                        "event_catch_volcarona",
+                        "event_catch_heatran",
+                        "event_catch_cobalion"
                     ],
                     [
-                        "event_catch_mesprit",
+                        "event_catch_virizion",
+                        "event_catch_terrakion",
+                        "event_catch_mesprit"
+                    ],
+                    [
                         "event_catch_azelf",
+                        "event_catch_haxorus",
                         "event_catch_uxie"
                     ],
                     [
-                        "event_catch_heatran",
-                        "event_catch_kyurem",
-                        "event_catch_cresselia"
+                        "event_catch_latios_latias",
+                        "event_catch_regirock",
+                        "event_catch_registeel_regice"
                     ],
                     [
-                        "event_catch_cobalion",
-                        "event_catch_virizion",
-                        "event_catch_terrakion"
-                    ],
-                    [
-                        "event_catch_volcarona",
+                        "event_catch_cresselia",
                         "event_catch_zekrom_reshiram",
-                        "event_catch_haxorus"
+                        "event_catch_kyurem"
                     ],
                     [
                         "legendary_hunt"
@@ -107,57 +107,57 @@
                 "h_alignment": "center",
                 "rows": [
                     [
-                        "event_defeat_iris",
-                        "event_meet_route_8_fisherman",
-                        "event_tmhm_hunt"
+                        "event_castelia_clowns_found",
+                        "event_find_musical_theatre_pansage",
+                        "event_anville_girl_talk"
                     ],
                     [
                         "event_mistralton_youngster_runway",
                         "event_village_bridge_room_noise",
-                        "event_anville_girl_talk",
-                        "event_find_musical_theatre_pansage",
-                        "event_castelia_clowns_found"
+                        "event_tmhm_hunt",
+                        "event_defeat_iris",
+                        "event_humilau_celestial_quest_started"
                     ],
                     [
-                        "event_humilau_celestial_quest_started",
                         "event_celestial_tower_bell_rung",
+                        "event_meet_route_8_fisherman",
                         "event_skyarrow_bridge_quest_cleared"
                     ],
                     [
                         "event_defeat_ghetsis",
-                        "event_defeat_cynthia",
-                        "event_defeat_hugh",
                         "event_defeat_alder",
-                        "event_defeat_gamefreak_morimoto"
+                        "event_defeat_gamefreak_morimoto",
+                        "event_defeat_gamefreak_nishino",
+                        "event_defeat_cynthia"
                     ],
                     [
-                        "event_defeat_gamefreak_nishino",
-                        "event_defeat_n",
+                        "event_defeat_hugh",
                         "event_defeat_colress",
+                        "event_defeat_n",
                         "event_defeat_league_rematch",
                         "event_defeat_benga",
                         "top_trainers_hunt"
                     ],
                     [
-                        "event_catch_regirock",
-                        "event_catch_registeel_regice",
-                        "event_catch_latios_latias",
-                        "event_catch_mesprit",
-                        "event_catch_azelf",
-                        "event_catch_uxie"
-                    ],
-                    [
+                        "event_catch_volcarona",
                         "event_catch_heatran",
-                        "event_catch_kyurem",
-                        "event_catch_cresselia",
                         "event_catch_cobalion",
                         "event_catch_virizion",
-                        "event_catch_terrakion"
+                        "event_catch_terrakion",
+                        "event_catch_mesprit"
                     ],
                     [
-                        "event_catch_volcarona",
-                        "event_catch_zekrom_reshiram",
+                        "event_catch_azelf",
                         "event_catch_haxorus",
+                        "event_catch_uxie",
+                        "event_catch_latios_latias",
+                        "event_catch_regirock",
+                        "event_catch_registeel_regice"
+                    ],
+                    [
+                        "event_catch_cresselia",
+                        "event_catch_zekrom_reshiram",
+                        "event_catch_kyurem",
                         "legendary_hunt"
                     ]
                 ]

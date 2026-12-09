@@ -1888,7 +1888,7 @@
                     "@celestial_tower, event_defeat_iris, event_humilau_celestial_quest_started"
                 ],
                 "visibility_rules": [
-                    "show_items, ^$uncleared|Celestial Tower/Ring the Bell (Event)|event_celestial_tower_bell_rung_hosted"
+                    "show_items, opt_postgame_on, ^$uncleared|Celestial Tower/Ring the Bell (Event)|event_celestial_tower_bell_rung_hosted"
                 ],
                 "hosted_item": "event_celestial_tower_bell_rung_hosted"
             }
@@ -4346,7 +4346,7 @@
                     "@humilau_city, event_defeat_iris"
                 ],
                 "visibility_rules": [
-                    "show_items, ^$uncleared|Humilau City/Start the Bell Quest (Event)|event_humilau_celestial_quest_started_hosted"
+                    "show_items, opt_postgame_on, ^$uncleared|Humilau City/Start the Bell Quest (Event)|event_humilau_celestial_quest_started_hosted"
                 ],
                 "hosted_item": "event_humilau_celestial_quest_started_hosted"
             },
@@ -10293,7 +10293,7 @@
                     "@route_8"
                 ],
                 "visibility_rules": [
-                    "show_items, ^$uncleared|Route 8/Meet the Fisherman (Event)|event_meet_route_8_fisherman_hosted"
+                    "show_items, opt_postgame_on, ^$uncleared|Route 8/Meet the Fisherman (Event)|event_meet_route_8_fisherman_hosted"
                 ],
                 "hosted_item": "event_meet_route_8_fisherman_hosted"
             },
@@ -16363,7 +16363,7 @@
                     "@skyarrow_bridge, @driftveil_drawbridge, @marine_tube, @route_15, @route_16, @tubeline_bridge, @village_bridge, event_defeat_iris"
                 ],
                 "visibility_rules": [
-                    "show_items, ^$uncleared|Skyarrow Bridge/Clear the Runner Quest (Event)|event_skyarrow_bridge_quest_cleared_hosted"
+                    "show_items, opt_postgame_on, ^$uncleared|Skyarrow Bridge/Clear the Runner Quest (Event)|event_skyarrow_bridge_quest_cleared_hosted"
                 ],
                 "hosted_item": "event_skyarrow_bridge_quest_cleared_hosted"
             },
