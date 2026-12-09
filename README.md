@@ -12,6 +12,15 @@ apworld | pack version
 :-------------------------:|:-------------------------:
 0.1.X   | 0.X.X
 
+## Roadmap
+Submaps coming as soon as Voltaria's map generation tool gets lighting right and won't cause me to wake up from the coma.
+
+## Versioning
+- Major version: AP compatibility (new features got implemented in the apworld, I don't offer backwards compatibility. Download older versions using the chart above)
+- Medium version: New features in the tracker
+- Minor version: bugfixes
+
+
 ## AI Disclosure
 Look, I made a lot of Pokémon poptrackers and am involved in almost all of them. At this point it's 50% copy and paste from old tracker and 50% just filling it with the data from another Pokémon Game. So, yes, AI was used to fully create this pack as it's just the same tedious work that I did over and over. Plus, this turned weeks into days. I'd rather have me, who did packs AI-less and know how they're supposed to look, make it with AI than a person who knows nothing make it with AI and not have any quality.
 

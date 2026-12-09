@@ -5,7 +5,7 @@
     "package_uid": "pokemon_bw2_ap",
     "min_poptracker_version": "0.35.4",
     "author": "palex00",
-    "versions_url": "",
+    "versions_url": "https://raw.githubusercontent.com/palex00/bw2-ap-tracker/versions/versions.json",
     "variants": {
         "standard": {
             "display_name": "Map Tracker (Horizontal)",
