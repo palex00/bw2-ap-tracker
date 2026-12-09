@@ -723,6 +723,28 @@
         ]
     },
     {
+        "name": "Post-Game Locations",
+        "type": "progressive",
+        "initial_stage_idx": 0,
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Post-Game Locations - OFF",
+                "img": "images/events/event_defeat_iris.png",
+                "img_mods": "@disabled",
+                "codes": "opt_postgame, opt_postgame_off",
+                "inherit_codes": false
+            },
+            {
+                "name": "Post-Game Locations - ON",
+                "img": "images/events/event_defeat_iris.png",
+                "codes": "opt_postgame, opt_postgame_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
         "name": "Flash Logic",
         "type": "progressive",
         "initial_stage_idx": 1,

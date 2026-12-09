@@ -5,6 +5,7 @@ SLOT_CODES = {
     shuffle_badges = {code = "opt_shuffle_badges", mapping = BOOL},
     hidden_items = {code = "opt_hidden_items", mapping = BOOL},
     habitat_list_checks = {code = "opt_habitat_list", mapping = BOOL},
+    exclude_postgame_checks = {code = "opt_postgame", mapping = {[false] = 1, [true] = 0}},
     flash_logic = {code = "opt_flash_logic", mapping = BOOL},
     dowsing_machine_logic = {code = "opt_dowsing"},
 }

@@ -162,6 +162,7 @@
                 "opt_shuffle_badges",
                 "opt_hidden_items",
                 "opt_habitat_list",
+                "opt_postgame",
                 "opt_trainer_full"
             ]
         ]
