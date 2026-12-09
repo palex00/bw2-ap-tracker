@@ -29,6 +29,8 @@ Tracker:AddMaps("maps/maps.json")
 -- Layout
 Tracker:AddLayouts("layouts/settings_popup.json")
 Tracker:AddLayouts("layouts/items/items.json")
+Tracker:AddLayouts("layouts/items/hm_row_no_tms.json")
+Tracker:AddLayouts("layouts/items/story_row_no_propcase.json")
 Tracker:AddLayouts("layouts/events.json")
 Tracker:AddLayouts("layouts/events/story.json")
 Tracker:AddLayouts("layouts/events/top_trainers_off.json")

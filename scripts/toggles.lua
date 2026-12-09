@@ -32,6 +32,34 @@ function toggle_legendary_hunt_goal()
     end
 end
 
+local hm_row_tms = false
+function toggle_hm_row()
+    local tms = has("opt_goal_tmhm_hunt_on")
+    if tms == hm_row_tms then
+        return
+    end
+    hm_row_tms = tms
+    if tms then
+        Tracker:AddLayouts("layouts/items/hm_row.json")
+    else
+        Tracker:AddLayouts("layouts/items/hm_row_no_tms.json")
+    end
+end
+
+local story_row_propcase = false
+function toggle_story_row()
+    local propcase = has("opt_trainer_full") or (partial_trainersanity() and has("opt_trainer_810256"))
+    if propcase == story_row_propcase then
+        return
+    end
+    story_row_propcase = propcase
+    if propcase then
+        Tracker:AddLayouts("layouts/items/story_row.json")
+    else
+        Tracker:AddLayouts("layouts/items/story_row_no_propcase.json")
+    end
+end
+
 --function toggle_inlogic()
 --    if inlogic_split() then
 --        Tracker:AddLayouts("layouts/inlogic/inlogic_split.json")

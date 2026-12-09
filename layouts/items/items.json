@@ -30,23 +30,17 @@
                         ]
                     },
                     {
+                        "type": "layout",
+                        "key": "key_items_hm_row"
+                    },
+                    {
                         "type": "itemgrid",
-                        "margin": "5,0,5,5",
+                        "margin": "41,0,41,0",
                         "item_margin": "2, 2",
                         "h_alignment": "center",
                         "item_height": 32,
                         "item_width": 32,
                         "rows": [
-                            [
-                                "hm01cut",
-                                "hm02fly",
-                                "hm03surf",
-                                "hm04strength",
-                                "hm05waterfall",
-                                "hm06dive",
-                                "tm70flash",
-                                "tms"
-                            ],
                             [
                                 "dowsingmachine",
                                 "superrod",
@@ -54,15 +48,21 @@
                                 "plasmacard",
                                 "cardkey",
                                 "dnasplicers"
-                            ],
-                            [
-                                "lunarwing",
-                                "magmastone",
-                                "permit",
-                                "grubbyhanky",
-                                "lightdarkstone",
-                                "propcase"
-                            ],
+                            ]
+                        ]
+                    },
+                    {
+                        "type": "layout",
+                        "key": "key_items_story_row"
+                    },
+                    {
+                        "type": "itemgrid",
+                        "margin": "23,0,23,5",
+                        "item_margin": "2, 2",
+                        "h_alignment": "center",
+                        "item_height": 32,
+                        "item_width": 32,
+                        "rows": [
                             [
                                 "monday",
                                 "tuesday",
@@ -117,8 +117,12 @@
                         ]
                     },
                     {
+                        "type": "layout",
+                        "key": "v_key_items_hm_row"
+                    },
+                    {
                         "type": "itemgrid",
-                        "margin": "5,0,5,5",
+                        "margin": "41,0,41,0",
                         "item_margin": "2, 2",
                         "h_alignment": "center",
                         "item_h_alignment": "center",
@@ -127,31 +131,29 @@
                         "item_width": 32,
                         "rows": [
                             [
-                                "hm01cut",
-                                "hm02fly",
-                                "hm03surf",
-                                "hm04strength",
-                                "hm05waterfall",
-                                "hm06dive",
-                                "tm70flash",
-                                "tms"
-                            ],
-                            [
                                 "dowsingmachine",
                                 "superrod",
                                 "colressmchn",
                                 "plasmacard",
                                 "cardkey",
                                 "dnasplicers"
-                            ],
-                            [
-                                "lunarwing",
-                                "magmastone",
-                                "permit",
-                                "grubbyhanky",
-                                "lightdarkstone",
-                                "propcase"
-                            ],
+                            ]
+                        ]
+                    },
+                    {
+                        "type": "layout",
+                        "key": "v_key_items_story_row"
+                    },
+                    {
+                        "type": "itemgrid",
+                        "margin": "23,0,23,5",
+                        "item_margin": "2, 2",
+                        "h_alignment": "center",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 32,
+                        "item_width": 32,
+                        "rows": [
                             [
                                 "sunday",
                                 "monday",

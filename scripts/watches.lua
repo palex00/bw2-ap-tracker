@@ -11,6 +11,9 @@ ScriptHost:AddWatchForCode("splitmap", "splitmap", toggle_splitmap)
 ScriptHost:AddWatchForCode("opt_postgame", "opt_postgame", toggle_postgame)
 ScriptHost:AddWatchForCode("opt_goal_top_trainers", "opt_goal_top_trainers", toggle_top_trainers_goal)
 ScriptHost:AddWatchForCode("opt_goal_legendary_hunt", "opt_goal_legendary_hunt", toggle_legendary_hunt_goal)
+ScriptHost:AddWatchForCode("opt_goal_tmhm_hunt", "opt_goal_tmhm_hunt", toggle_hm_row)
+ScriptHost:AddWatchForCode("opt_trainer_full", "opt_trainer_full", toggle_story_row)
+ScriptHost:AddWatchForCode("opt_trainer_810256", "opt_trainer_810256", toggle_story_row)
 
 -- Pokemon Related
 --ScriptHost:AddWatchForCode("encounter_tracking", "encounter_tracking", updatePokemon)

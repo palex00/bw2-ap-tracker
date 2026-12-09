@@ -1,0 +1,44 @@
+{
+    "key_items_hm_row": {
+        "type": "itemgrid",
+        "margin": "5,0,5,0",
+        "item_margin": "2, 2",
+        "h_alignment": "center",
+        "item_height": 32,
+        "item_width": 32,
+        "rows": [
+            [
+                "hm01cut",
+                "hm02fly",
+                "hm03surf",
+                "hm04strength",
+                "hm05waterfall",
+                "hm06dive",
+                "tm70flash",
+                "tms"
+            ]
+        ]
+    },
+    "v_key_items_hm_row": {
+        "type": "itemgrid",
+        "margin": "5,0,5,0",
+        "item_margin": "2, 2",
+        "h_alignment": "center",
+        "item_h_alignment": "center",
+        "item_v_alignment": "center",
+        "item_height": 32,
+        "item_width": 32,
+        "rows": [
+            [
+                "hm01cut",
+                "hm02fly",
+                "hm03surf",
+                "hm04strength",
+                "hm05waterfall",
+                "hm06dive",
+                "tm70flash",
+                "tms"
+            ]
+        ]
+    }
+}

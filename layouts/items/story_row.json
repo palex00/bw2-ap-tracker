@@ -1,0 +1,40 @@
+{
+    "key_items_story_row": {
+        "type": "itemgrid",
+        "margin": "41,0,41,0",
+        "item_margin": "2, 2",
+        "h_alignment": "center",
+        "item_height": 32,
+        "item_width": 32,
+        "rows": [
+            [
+                "lunarwing",
+                "magmastone",
+                "permit",
+                "grubbyhanky",
+                "lightdarkstone",
+                "propcase"
+            ]
+        ]
+    },
+    "v_key_items_story_row": {
+        "type": "itemgrid",
+        "margin": "41,0,41,0",
+        "item_margin": "2, 2",
+        "h_alignment": "center",
+        "item_h_alignment": "center",
+        "item_v_alignment": "center",
+        "item_height": 32,
+        "item_width": 32,
+        "rows": [
+            [
+                "lunarwing",
+                "magmastone",
+                "permit",
+                "grubbyhanky",
+                "lightdarkstone",
+                "propcase"
+            ]
+        ]
+    }
+}
